@@ -1,0 +1,6 @@
+﻿import fs from 'node:fs';
+let p='src/main.jsx',s=fs.readFileSync(p,'utf8');
+s=s.replace("function Footer(){return <footer", "function Footer(){const root=useRef();useEffect(()=>{const sync=()=>root.current?.querySelectorAll('.footer-columns>details').forEach(d=>d.open=innerWidth>=750);sync();addEventListener('resize',sync);return()=>removeEventListener('resize',sync)},[]);return <footer ref={root}");
+s=s.replace("{region}⌄", "{region.split(' · ')[1]}⌄");
+s=s.replace("useEffect(()=>{document.body.style.overflow=panel||quick?'hidden':'';return()=>{document.body.style.overflow=''}},[panel,quick]);", "useEffect(()=>{document.body.style.overflow=panel||quick?'hidden':'';const previous=document.activeElement;const trap=e=>{if(e.key!=='Tab'||(!panel&&!quick))return;const items=[...document.querySelectorAll('.drawer button,.drawer a,.drawer input,.drawer select,.drawer summary')].filter(x=>x.offsetParent!==null);const first=items[0],last=items.at(-1);if(e.shiftKey&&document.activeElement===first){e.preventDefault();last?.focus()}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first?.focus()}};document.addEventListener('keydown',trap);return()=>{document.body.style.overflow='';document.removeEventListener('keydown',trap);previous?.focus()}},[panel,quick]);");
+fs.writeFileSync(p,s);

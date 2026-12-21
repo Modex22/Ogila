@@ -1,0 +1,4 @@
+import {chromium} from 'playwright';import fs from 'node:fs';
+const browser=await chromium.launch({channel:'chrome',headless:true});const page=await browser.newPage({viewport:{width:1440,height:900}});
+for(const [name,url]of [['collection','https://afends.com/collections/womens-new-arrivals'],['product','https://afends.com/products/afends-martina-organic-knit-maxi-dress-club-stripe-cabana']]){await page.goto(url,{waitUntil:'domcontentloaded'});await page.waitForTimeout(3000);await page.evaluate(()=>document.querySelectorAll('[class*=klaviyo-form]').forEach(e=>e.remove()));fs.writeFileSync(`capture/${name}.json`,JSON.stringify(await page.evaluate(()=>({text:document.querySelector('main').innerText,images:[...document.querySelector('main').querySelectorAll('img')].slice(0,10).map(i=>i.currentSrc),title:document.title})),null,2));await page.screenshot({path:`capture/source/${name}-1440.png`,fullPage:false});}
+await browser.close();

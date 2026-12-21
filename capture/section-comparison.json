@@ -1,0 +1,128 @@
+[
+  {
+    "section": "hero",
+    "width": 1440,
+    "sourceHeight": 900,
+    "rebuildHeight": 900,
+    "differencePercent": 0.41
+  },
+  {
+    "section": "womens",
+    "width": 1440,
+    "sourceHeight": 1242,
+    "rebuildHeight": 600,
+    "differencePercent": 68.61
+  },
+  {
+    "section": "best",
+    "width": 1440,
+    "sourceHeight": 900,
+    "rebuildHeight": 900,
+    "differencePercent": 3.52
+  },
+  {
+    "section": "mens",
+    "width": 1440,
+    "sourceHeight": 600,
+    "rebuildHeight": 600,
+    "differencePercent": 26.42
+  },
+  {
+    "section": "values",
+    "width": 1440,
+    "sourceHeight": 121,
+    "rebuildHeight": 123,
+    "differencePercent": 7.52
+  },
+  {
+    "section": "footer",
+    "width": 1440,
+    "sourceHeight": 556,
+    "rebuildHeight": 594,
+    "differencePercent": 13.34
+  },
+  {
+    "section": "hero",
+    "width": 768,
+    "sourceHeight": 900,
+    "rebuildHeight": 900,
+    "differencePercent": 55.79
+  },
+  {
+    "section": "womens",
+    "width": 768,
+    "sourceHeight": 557,
+    "rebuildHeight": 559,
+    "differencePercent": 58.08
+  },
+  {
+    "section": "best",
+    "width": 768,
+    "sourceHeight": 480,
+    "rebuildHeight": 480,
+    "differencePercent": 6.43
+  },
+  {
+    "section": "mens",
+    "width": 768,
+    "sourceHeight": 438,
+    "rebuildHeight": 559,
+    "differencePercent": 61.77
+  },
+  {
+    "section": "values",
+    "width": 768,
+    "sourceHeight": 122,
+    "rebuildHeight": 138,
+    "differencePercent": 20.52
+  },
+  {
+    "section": "footer",
+    "width": 768,
+    "sourceHeight": 666,
+    "rebuildHeight": 634,
+    "differencePercent": 12.88
+  },
+  {
+    "section": "hero",
+    "width": 390,
+    "sourceHeight": 900,
+    "rebuildHeight": 900,
+    "differencePercent": 67.22
+  },
+  {
+    "section": "womens",
+    "width": 390,
+    "sourceHeight": 474,
+    "rebuildHeight": 555,
+    "differencePercent": 48.12
+  },
+  {
+    "section": "best",
+    "width": 390,
+    "sourceHeight": 878,
+    "rebuildHeight": 876,
+    "differencePercent": 17.57
+  },
+  {
+    "section": "mens",
+    "width": 390,
+    "sourceHeight": 482,
+    "rebuildHeight": 569,
+    "differencePercent": 40.03
+  },
+  {
+    "section": "values",
+    "width": 390,
+    "sourceHeight": 90,
+    "rebuildHeight": 121,
+    "differencePercent": 34
+  },
+  {
+    "section": "footer",
+    "width": 390,
+    "sourceHeight": 554,
+    "rebuildHeight": 786,
+    "differencePercent": 38.27
+  }
+]

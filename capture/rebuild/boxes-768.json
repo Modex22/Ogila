@@ -1,0 +1,34 @@
+{
+  "header": {
+    "top": 0,
+    "height": 60
+  },
+  "hero": {
+    "top": 0,
+    "height": 900
+  },
+  "womens": {
+    "top": 900,
+    "height": 559
+  },
+  "best": {
+    "top": 1458.8125,
+    "height": 480
+  },
+  "mens": {
+    "top": 1938.8125,
+    "height": 559
+  },
+  "news": {
+    "top": 2497.625,
+    "height": 326
+  },
+  "values": {
+    "top": 2823.625,
+    "height": 138
+  },
+  "footer": {
+    "top": 2961.625,
+    "height": 634
+  }
+}

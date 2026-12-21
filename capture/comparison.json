@@ -1,0 +1,20 @@
+[
+  {
+    "width": 1440,
+    "sourceHeight": 4647,
+    "rebuildHeight": 4254,
+    "differencePercent": 51.159903043779735
+  },
+  {
+    "width": 768,
+    "sourceHeight": 3490,
+    "rebuildHeight": 3626,
+    "differencePercent": 46.55719973800331
+  },
+  {
+    "width": 390,
+    "sourceHeight": 3705,
+    "rebuildHeight": 4750,
+    "differencePercent": 61.82310391363023
+  }
+]

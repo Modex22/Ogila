@@ -1,0 +1,136 @@
+.collection-page,
+.culture-page {
+  padding: 118px 20px 60px;
+  min-height: 70vh;
+}
+.breadcrumbs {
+  font-size: 11px;
+  color: #555;
+  margin-bottom: 30px;
+}
+.collection-page h1 {
+  font-size: 26px;
+}
+.collection-toolbar {
+  display: flex;
+  align-items: center;
+  border-top: 1px solid #ddd;
+  border-bottom: 1px solid #ddd;
+  padding: 18px 0;
+  margin-top: 30px;
+  gap: 30px;
+}
+.collection-toolbar label {
+  margin-left: auto;
+}
+.collection-toolbar select {
+  border: 0;
+  background: transparent;
+  padding-left: 10px;
+}
+.filter-options {
+  display: flex;
+  gap: 10px;
+  padding: 20px 0;
+}
+.filter-options button {
+  border: 1px solid #ddd;
+  padding: 10px 20px;
+}
+.catalog {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px 10px;
+  margin-top: 20px;
+}
+.catalog .product-image {
+  aspect-ratio: 0.66;
+}
+.grouped-catalog {
+  display: block;
+}
+.catalog-group + .catalog-group {
+  margin-top: 35px;
+}
+.catalog-group h2 {
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+.catalog-group-products {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px 10px;
+}
+.empty {
+  padding: 80px 0;
+  text-align: center;
+}
+.product-page {
+  padding-top: 90px;
+  display: grid;
+  grid-template-columns: 65% 35%;
+  gap: 0;
+}
+.product-photos {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5px;
+}
+.product-photos img {
+  width: 100%;
+  height: auto;
+}
+.product-info {
+  padding: 50px 40px;
+}
+.product-info > p:first-child {
+  font-size: 11px;
+  margin-bottom: 40px;
+}
+.product-info h1 {
+  font-size: 26px;
+  margin-bottom: 6px;
+}
+.product-info h2 {
+  font-size: 16px;
+  font-weight: normal;
+  line-height: 1.4;
+}
+.product-info hr {
+  border: 0;
+  border-top: 1px solid #ddd;
+  margin: 25px 0;
+}
+.product-info label {
+  display: block;
+  margin-top: 25px;
+}
+.sizes {
+  display: flex;
+  gap: 8px;
+  margin: 15px 0 25px;
+}
+.sizes button {
+  flex: 1;
+  border: 1px solid #ccc;
+  padding: 12px 10px;
+}
+.selected {
+  background: #111 !important;
+  color: #fff !important;
+  border-color: #111 !important;
+}
+.product-info details,
+.drawer details {
+  border-top: 1px solid #ccc;
+  padding: 18px 0;
+}
+.product-info summary,
+.drawer summary {
+  cursor: pointer;
+  font-weight: bold;
+}
+.product-info details p {
+  margin-top: 16px;
+  line-height: 1.5;
+}

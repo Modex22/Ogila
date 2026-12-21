@@ -1,0 +1,873 @@
+{
+  "products": [
+    {
+      "href": "/products/afends-powell-organic-short-sleeve-shirt-red-check",
+      "name": "Powell - Short Sleeve Shirt - Red Check",
+      "text": "OGILA Powell - Short Sleeve Shirt - Red Check Organic Add ► Added Added Add Powell - Short Sleeve Shirt Short Sleeve Shirt $109.99 AUD",
+      "price": "$109.99 AUD",
+      "images": [
+        "/assets/40043ea19b241a.webp",
+        "/assets/19376633577526.webp"
+      ],
+      "gender": "mens",
+      "id": "afends-powell-organic-short-sleeve-shirt-red-check"
+    },
+    {
+      "href": "/products/afends-mirror-recycled-swim-short-22-inch-black",
+      "name": "Mirror - Swim Short 22",
+      "text": "OGILA Mirror - Swim Short 22\" - Black Recycled Add ► Added Added Add Mirror - Swim Short 22\" Swim Short 22\" $79.99 AUD",
+      "price": "$79.99 AUD",
+      "images": [
+        "/assets/761dc112d99912.webp",
+        "/assets/70e6aba1d48f32.webp"
+      ],
+      "gender": "mens",
+      "id": "afends-mirror-recycled-swim-short-22-inch-black"
+    },
+    {
+      "href": "/products/afends-mirror-recycled-sports-jersey-black",
+      "name": "Mirror - Sports Jersey - Black",
+      "text": "OGILA Mirror - Sports Jersey - Black Recycled Add ► Added Added Add Mirror - Sports Jersey Sports Jersey $89.99 AUD",
+      "price": "$89.99 AUD",
+      "images": [
+        "/assets/21a9b6046faea9.webp",
+        "/assets/4167a8123fb6ba.webp"
+      ],
+      "gender": "mens",
+      "id": "afends-mirror-recycled-sports-jersey-black"
+    },
+    {
+      "href": "/products/afends-mirror-recycled-five-panel-cap-black",
+      "name": "Mirror - Five Panel Cap - Black",
+      "text": "OGILA Mirror - Five Panel Cap - Black Recycled Add ► Added Mirror - Five Panel Cap Five Panel Cap $49.99 AUD",
+      "price": "$49.99 AUD",
+      "images": [
+        "/assets/00ccf4a02b856b.webp",
+        "/assets/be5d5039100578.webp"
+      ],
+      "gender": "mens",
+      "id": "afends-mirror-recycled-five-panel-cap-black"
+    },
+    {
+      "href": "/products/afends-rise-shine-recycled-boxy-fit-tee-blue-camo",
+      "name": "Rise Shine - Boxy Fit Tee - Blue Camo",
+      "text": "OGILA Rise Shine - Boxy Fit Tee - Blue Camo Recycled Add ► Added Added Add Rise Shine - Boxy Fit Tee Boxy Fit Tee $79.99 AUD",
+      "price": "$79.99 AUD",
+      "images": [
+        "/assets/547524dbab6795.webp",
+        "/assets/ac474f186bcc5d.webp"
+      ],
+      "gender": "mens",
+      "id": "afends-rise-shine-recycled-boxy-fit-tee-blue-camo"
+    },
+    {
+      "href": "/products/afends-rise-n-shine-harper-organic-workwear-short-24-inch-black-camo",
+      "name": "Rise N' Shine Harper - Workwear Short 24",
+      "text": "OGILA Rise N' Shine Harper - Workwear Short 24\" - Black Camo Organic Add ► Added Added Add Rise N' Shine Harper - Workwear Short 24\" Workwear Short 24\" $129.99 AUD",
+      "price": "$129.99 AUD",
+      "images": [
+        "/assets/3e15c0a45fc035.webp",
+        "/assets/560d8be097b032.webp"
+      ],
+      "gender": "mens",
+      "id": "afends-rise-n-shine-harper-organic-workwear-short-24-inch-black-camo"
+    },
+    {
+      "href": "/products/afends-rise-n-shine-surf-related-recycled-boardshort-24-inch-blue-camo",
+      "name": "Rise N' Shine - Surf Related Boardshort 24",
+      "text": "OGILA Rise N' Shine - Surf Related Boardshort 24\" - Blue Camo Recycled Add ► Added Added Add Rise N' Shine - Surf Related Boardshort 24\" Surf Related Boardshort 24\" $99.99 AUD",
+      "price": "$99.99 AUD",
+      "images": [
+        "/assets/163dbd957701e6.webp",
+        "/assets/067d949038ec1e.webp"
+      ],
+      "gender": "mens",
+      "id": "afends-rise-n-shine-surf-related-recycled-boardshort-24-inch-blue-camo"
+    },
+    {
+      "href": "/products/afends-rise-n-shine-recycled-sports-cap-blue-camo",
+      "name": "Rise N' Shine - Sports Cap - Blue Camo",
+      "text": "OGILA Rise N' Shine - Sports Cap - Blue Camo Recycled Add ► Added Rise N' Shine - Sports Cap Sports Cap $59.99 AUD",
+      "price": "$59.99 AUD",
+      "images": [
+        "/assets/b6b33bfa90adb0.webp",
+        "/assets/76ab899d5e4711.webp"
+      ],
+      "gender": "mens",
+      "id": "afends-rise-n-shine-recycled-sports-cap-blue-camo"
+    },
+    {
+      "href": "/products/afends-mens-classic-retro-tee-white",
+      "name": "Classic - Retro Tee - White",
+      "text": "Classic - Retro Tee - White Hemp Add ► Added Added Add Classic - Retro Tee 2 FOR $110 Retro Tee $69.99 AUD",
+      "price": "$69.99 AUD",
+      "images": [
+        "/assets/bad37a04889bc2.jpg",
+        "/assets/cbc6424fdf62cf.png"
+      ],
+      "gender": "mens",
+      "id": "afends-mens-classic-retro-tee-white"
+    },
+    {
+      "href": "/products/afends-mens-genesis-heavyweight-boxy-tee-white",
+      "name": "Genesis - Heavyweight Boxy Tee - White",
+      "text": "Genesis - Heavyweight Boxy Tee - White Recycled Add ► Added Added Add Genesis - Heavyweight Boxy Tee 2 FOR $110 Heavyweight Boxy Tee $69.99 AUD",
+      "price": "$69.99 AUD",
+      "images": [
+        "/assets/efefdf58ebd818.png",
+        "/assets/6f22a5506fe3c1.jpg"
+      ],
+      "gender": "mens",
+      "id": "afends-mens-genesis-heavyweight-boxy-tee-white"
+    },
+    {
+      "href": "/products/afends-check-mate-recycled-boxy-fit-tee-moonbeam",
+      "name": "Check Mate - Boxy Fit Tee - Moonbeam",
+      "text": "OGILA Check Mate - Boxy Fit Tee - Moonbeam Recycled Add ► Added Added Add Check Mate - Boxy Fit Tee Boxy Fit Tee $69.99 AUD",
+      "price": "$69.99 AUD",
+      "images": [
+        "/assets/de61e2e0cb9950.webp",
+        "/assets/94718efdcd3703.webp"
+      ],
+      "gender": "mens",
+      "id": "afends-check-mate-recycled-boxy-fit-tee-moonbeam"
+    },
+    {
+      "href": "/products/afends-club-organic-knit-polo-shirt-blue-stripe",
+      "name": "Club - Knit Polo Shirt - Blue Stripe",
+      "text": "OGILA Club - Knit Polo Shirt - Blue Stripe Organic Add ► Added Added Add Club - Knit Polo Shirt Knit Polo Shirt $119.99 AUD",
+      "price": "$119.99 AUD",
+      "images": [
+        "/assets/faab31d085374d.webp",
+        "/assets/6b88ee43b4cae4.jpg"
+      ],
+      "gender": "mens",
+      "id": "afends-club-organic-knit-polo-shirt-blue-stripe"
+    },
+    {
+      "href": "/products/afends-mens-vintage-genesis-heavyweight-distressed-boxy-tee-worn-white",
+      "name": "Vintage Genesis - Heavyweight Distressed Boxy Tee - Worn White",
+      "text": "Vintage Genesis - Heavyweight Distressed Boxy Tee - Worn White Recycled Add ► Added Added Add Vintage Genesis - Heavyweight Distressed Boxy Tee 2 FOR $110 Heavyweight Distressed Boxy Tee $79.99 AUD",
+      "price": "$79.99 AUD",
+      "images": [
+        "/assets/91425533f14f88.jpg",
+        "/assets/d1b0c867c0bb86.png"
+      ],
+      "gender": "mens",
+      "id": "afends-mens-vintage-genesis-heavyweight-distressed-boxy-tee-worn-white"
+    },
+    {
+      "href": "/products/afends-mens-vintage-genesis-heavyweight-distressed-boxy-tee-stone-black",
+      "name": "Vintage Genesis - Heavyweight Distressed Boxy Tee - Stone Black",
+      "text": "Vintage Genesis - Heavyweight Distressed Boxy Tee - Stone Black Recycled Add ► Added Added Add Vintage Genesis - Heavyweight Distressed Boxy Tee 2 FOR $110 Heavyweight Distressed Boxy Tee $79.99 AUD",
+      "price": "$79.99 AUD",
+      "images": [
+        "/assets/f6cfba930d6c79.webp",
+        "/assets/d16dbfffc3185c.png"
+      ],
+      "gender": "mens",
+      "id": "afends-mens-vintage-genesis-heavyweight-distressed-boxy-tee-stone-black"
+    },
+    {
+      "href": "/products/afends-tag-surf-related-recycled-boardshort-21-inch-black",
+      "name": "Tag - Surf Related Boardshort 21",
+      "text": "OGILA Tag - Surf Related Boardshort 21\" - Black Recycled Add ► Added Added Add Tag - Surf Related Boardshort 21\" Surf Related Boardshort 21\" $99.99 AUD",
+      "price": "$99.99 AUD",
+      "images": [
+        "/assets/4e15e216418176.webp",
+        "/assets/d1c226c7beaf20.webp"
+      ],
+      "gender": "mens",
+      "id": "afends-tag-surf-related-recycled-boardshort-21-inch-black"
+    },
+    {
+      "href": "/products/afends-mens-forum-hemp-surf-related-boardshort-20-burgundy",
+      "name": "Forum - Surf Related Boardshort 22",
+      "text": "Forum - Surf Related Boardshort 22\" - Burgundy Hemp Add ► Added Added Add Forum - Surf Related Boardshort 22\" Surf Related Boardshort 22\" $99.99 AUD",
+      "price": "$99.99 AUD",
+      "images": [
+        "/assets/e5c0bbf133d382.png",
+        "/assets/2fb10a978313cb.png"
+      ],
+      "gender": "mens",
+      "id": "afends-mens-forum-hemp-surf-related-boardshort-20-burgundy"
+    },
+    {
+      "href": "/products/afends-mens-house-related-cargo-swim-short-20-inch-black",
+      "name": "House Related - Cargo Swim Short 21",
+      "text": "House Related - Cargo Swim Short 21\" - Black Recycled Add ► Added Added Add House Related - Cargo Swim Short 21\" Cargo Swim Short 21\" $89.99 AUD",
+      "price": "$89.99 AUD",
+      "images": [
+        "/assets/73b60d041e6d4c.png",
+        "/assets/7bca7f1f021129.png"
+      ],
+      "gender": "mens",
+      "id": "afends-mens-house-related-cargo-swim-short-20-inch-black"
+    },
+    {
+      "href": "/products/afends-mens-forum-hemp-surf-related-boardshort-20-pine",
+      "name": "Forum - Surf Related Boardshort 22",
+      "text": "Forum - Surf Related Boardshort 22\" - Pine Hemp Add ► Added Added Add Forum - Surf Related Boardshort 22\" Surf Related Boardshort 22\" $99.99 AUD",
+      "price": "$99.99 AUD",
+      "images": [
+        "/assets/48715feeef94ce.jpg",
+        "/assets/2c751adece88ec.png"
+      ],
+      "gender": "mens",
+      "id": "afends-mens-forum-hemp-surf-related-boardshort-20-pine"
+    },
+    {
+      "href": "/products/afends-mens-forum-hemp-surf-related-v2-boardshort-22-inch-black",
+      "name": "Forum - Surf Related V2 Boardshort 22",
+      "text": "Forum - Surf Related V2 Boardshort 22\" - Black Hemp Add ► Added Added Add Forum - Surf Related V2 Boardshort 22\" Surf Related V2 Boardshort 22\" $99.99 AUD",
+      "price": "$99.99 AUD",
+      "images": [
+        "/assets/980264c3a87af8.jpg",
+        "/assets/f5668eb5ea5b12.png"
+      ],
+      "gender": "mens",
+      "id": "afends-mens-forum-hemp-surf-related-v2-boardshort-22-inch-black"
+    },
+    {
+      "href": "/products/afends-mens-forum-hemp-surf-related-v2-boardshort-22-inch-black-stripe",
+      "name": "Forum - Surf Related V2 Boardshort 22",
+      "text": "Forum - Surf Related V2 Boardshort 22\" - Black Stripe Hemp Add ► Added Added Add Forum - Surf Related V2 Boardshort 22\" Surf Related V2 Boardshort 22\" $99.99 AUD",
+      "price": "$99.99 AUD",
+      "images": [
+        "/assets/18a3e120f944db.webp",
+        "/assets/531eaf420ef593.webp"
+      ],
+      "gender": "mens",
+      "id": "afends-mens-forum-hemp-surf-related-v2-boardshort-22-inch-black-stripe"
+    },
+    {
+      "href": "/products/afends-mens-equipment-workwear-short-sleeve-shirt-coffee",
+      "name": "Equipment - Workwear Short Sleeve Shirt - Coffee",
+      "text": "Equipment - Workwear Short Sleeve Shirt - Coffee Recycled Add ► Added Added Add Equipment - Workwear Short Sleeve Shirt Workwear Short Sleeve Shirt $119.99 AUD",
+      "price": "$119.99 AUD",
+      "images": [
+        "/assets/03714dda388199.jpg",
+        "/assets/b07ff03242507b.webp"
+      ],
+      "gender": "mens",
+      "id": "afends-mens-equipment-workwear-short-sleeve-shirt-coffee"
+    },
+    {
+      "href": "/products/afends-mens-cora-knit-polo-shirt-coffee-stripe",
+      "name": "Cora - Knit Polo Shirt - Coffee Stripe",
+      "text": "Cora - Knit Polo Shirt - Coffee Stripe Add ► Added Added Add Cora - Knit Polo Shirt Knit Polo Shirt $109.99 AUD",
+      "price": "$109.99 AUD",
+      "images": [
+        "/assets/7f4533733fcdcd.webp",
+        "/assets/3fa6e71c57485c.webp"
+      ],
+      "gender": "mens",
+      "id": "afends-mens-cora-knit-polo-shirt-coffee-stripe"
+    },
+    {
+      "href": "/products/afends-club-organic-knit-polo-shirt-multi",
+      "name": "Club - Knit Polo Shirt - Club Stripe",
+      "text": "Club - Knit Polo Shirt - Club Stripe Organic Add ► Added Added Add Club - Knit Polo Shirt Knit Polo Shirt $109.99 AUD",
+      "price": "$109.99 AUD",
+      "images": [
+        "/assets/b68b5cc0e801c8.jpg",
+        "/assets/030df662f53e52.webp"
+      ],
+      "gender": "mens",
+      "id": "afends-club-organic-knit-polo-shirt-multi"
+    },
+    {
+      "href": "/products/afends-mens-club-knit-polo-shirt-black-white",
+      "name": "Club - Knit Polo Shirt - Black / White",
+      "text": "Club - Knit Polo Shirt - Black / White Add ► Added Added Add Club - Knit Polo Shirt Knit Polo Shirt $109.99 AUD",
+      "price": "$109.99 AUD",
+      "images": [
+        "/assets/99a8da9f13146c.webp",
+        "/assets/a15209980dcafe.webp"
+      ],
+      "gender": "mens",
+      "id": "afends-mens-club-knit-polo-shirt-black-white"
+    }
+  ],
+  "sections": [
+    {
+      "text": "OGILA COMMUNITY\nSHOP NOW ►",
+      "images": [
+        {
+          "src": "/assets/0fdf6bc6d30aab.jpg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/424c6e7f55ae43.jpg",
+          "alt": ""
+        }
+      ],
+      "links": [
+        {
+          "text": "",
+          "href": "/collections/womens-new-arrivals"
+        },
+        {
+          "text": "SHOP NOW ►",
+          "href": "/collections/womens-new-arrivals"
+        }
+      ],
+      "campaign": {
+        "video": "/assets/ogila-hero.mp4",
+        "poster": "/assets/ogila-hero.jpg"
+      },
+      "videos": [
+        {
+          "src": "/assets/9e59725a347f5e.mp4",
+          "poster": "/assets/a8dc322c7d6716.jpg"
+        },
+        {
+          "src": "/assets/9568a1765c2a25.mp4",
+          "poster": "/assets/1c8ec02546f42f.jpg"
+        }
+      ]
+    },
+    {
+      "text": "ALL WOMENS CLOTHING\nSHOP NOW ?\nSHOP BY COLLECTION\nDRESSES\nSKIRTS\nTOPS\nPANTS\nSHORTS\nSETS\nJUMPSUITS",
+      "images": [
+        {
+          "src": "/assets/women/jaded-london-dress.jpg",
+          "alt": "Womens collection"
+        }
+      ],
+      "links": [
+        {
+          "text": "ALL WOMENS CLOTHING\nSHOP NOW ?",
+          "href": "/collections/all-womens-clothing"
+        },
+        {
+          "text": "Black dress with mesh top",
+          "href": "/products/ogila-black-dress-with-mesh-top"
+        },
+        {
+          "text": "Boohoo dress",
+          "href": "/products/ogila-boohoo-dress"
+        },
+        {
+          "text": "Jaded London dress",
+          "href": "/products/ogila-jaded-london-dress"
+        },
+        {
+          "text": "Leather runched dress",
+          "href": "/products/ogila-leather-runched-dress"
+        },
+        {
+          "text": "Metallic dress",
+          "href": "/products/ogila-metallic-dress"
+        },
+        {
+          "text": "Black cargo skirt",
+          "href": "/products/ogila-black-cargo-skirt"
+        },
+        {
+          "text": "H&M cut out skirt",
+          "href": "/products/ogila-h-m-cut-out-skirt"
+        },
+        {
+          "text": "Leather maxi skirt",
+          "href": "/products/ogila-leather-maxi-skirt"
+        },
+        {
+          "text": "SHEIN drawstring skirt",
+          "href": "/products/ogila-shein-drawstring-skirt"
+        },
+        {
+          "text": "Brown crop top",
+          "href": "/products/ogila-brown-crop-top"
+        },
+        {
+          "text": "Luxe 2 kill corset",
+          "href": "/products/ogila-luxe-2-kill-corset"
+        },
+        {
+          "text": "Corporate pants",
+          "href": "/products/ogila-corporate-pants"
+        },
+        {
+          "text": "Fashionova lace up jeans",
+          "href": "/products/ogila-fashionova-lace-up-jeans"
+        },
+        {
+          "text": "Ripped shorts",
+          "href": "/products/ogila-ripped-shorts"
+        },
+        {
+          "text": "Mars the label 2pcs set",
+          "href": "/products/ogila-mars-the-label-2pcs-set"
+        },
+        {
+          "text": "Buckle jump suit",
+          "href": "/products/ogila-buckle-jump-suit"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "text": "BEST SELLERS\nSHOP WOMENS ►\nBEST SELLERS\nSHOP MENS ►",
+      "images": [
+        {
+          "src": "/assets/women/jaded-london-dress.jpg",
+          "alt": "Womens best sellers"
+        },
+        {
+          "src": "/assets/0767876e0a725d.jpg",
+          "alt": ""
+        }
+      ],
+      "links": [
+        {
+          "text": "",
+          "href": "/collections/womens-best-sellers"
+        },
+        {
+          "text": "SHOP WOMENS ►",
+          "href": "/collections/mens-best-sellers"
+        },
+        {
+          "text": "",
+          "href": "/collections/mens-best-sellers"
+        },
+        {
+          "text": "SHOP MENS ►",
+          "href": "/collections/mens-best-sellers"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "text": "ALL MEN'S CLOTHING\nSHOP NOW ►\nSHOP BY COLLECTION\nTEES\nBOARDSHORTS\nSHIRTS\nSHORTS",
+      "images": [
+        {
+          "src": "/assets/d64122df60ef1e.webp",
+          "alt": ""
+        }
+      ],
+      "links": [
+        {
+          "text": "ALL MEN'S CLOTHING\nSHOP NOW ►",
+          "href": "/collections/all-mens-clothing"
+        },
+        {
+          "text": "",
+          "href": "/products/afends-powell-organic-short-sleeve-shirt-red-check"
+        },
+        {
+          "text": "",
+          "href": "/products/afends-mirror-recycled-swim-short-22-inch-black"
+        },
+        {
+          "text": "",
+          "href": "/products/afends-mirror-recycled-sports-jersey-black"
+        },
+        {
+          "text": "",
+          "href": "/products/afends-mirror-recycled-five-panel-cap-black"
+        },
+        {
+          "text": "",
+          "href": "/products/afends-rise-shine-recycled-boxy-fit-tee-blue-camo"
+        },
+        {
+          "text": "",
+          "href": "/products/afends-rise-n-shine-harper-organic-workwear-short-24-inch-black-camo"
+        },
+        {
+          "text": "",
+          "href": "/products/afends-rise-n-shine-surf-related-recycled-boardshort-24-inch-blue-camo"
+        },
+        {
+          "text": "",
+          "href": "/products/afends-rise-n-shine-recycled-sports-cap-blue-camo"
+        },
+        {
+          "text": "\n                  \n                    OGILA Mirror - Sports Jersey - Black\n                  \n                ",
+          "href": "/products/afends-mirror-recycled-sports-jersey-black"
+        },
+        {
+          "text": "\n                  \n                    OGILA Rise Shine - Boxy Fit Tee - Blue Camo\n                  \n                ",
+          "href": "/products/afends-rise-shine-recycled-boxy-fit-tee-blue-camo"
+        },
+        {
+          "text": "\n                  \n                    Classic - Retro Tee - White\n                  \n                ",
+          "href": "/products/afends-mens-classic-retro-tee-white"
+        },
+        {
+          "text": "\n                  \n                    Genesis - Heavyweight Boxy Tee - White\n                  \n                ",
+          "href": "/products/afends-mens-genesis-heavyweight-boxy-tee-white"
+        },
+        {
+          "text": "\n                  \n                    OGILA Check Mate - Boxy Fit Tee - Moonbeam\n                  \n                ",
+          "href": "/products/afends-check-mate-recycled-boxy-fit-tee-moonbeam"
+        },
+        {
+          "text": "\n                  \n                    OGILA Club - Knit Polo Shirt - Blue Stripe\n                  \n                ",
+          "href": "/products/afends-club-organic-knit-polo-shirt-blue-stripe"
+        },
+        {
+          "text": "\n                  \n                    Vintage Genesis - Heavyweight Distressed Boxy Tee - Worn White\n                  \n                ",
+          "href": "/products/afends-mens-vintage-genesis-heavyweight-distressed-boxy-tee-worn-white"
+        },
+        {
+          "text": "\n                  \n                    Vintage Genesis - Heavyweight Distressed Boxy Tee - Stone Black\n                  \n                ",
+          "href": "/products/afends-mens-vintage-genesis-heavyweight-distressed-boxy-tee-stone-black"
+        },
+        {
+          "text": "\n                  \n                    OGILA Rise N' Shine - Surf Related Boardshort 24\" - Blue Camo\n                  \n                ",
+          "href": "/products/afends-rise-n-shine-surf-related-recycled-boardshort-24-inch-blue-camo"
+        },
+        {
+          "text": "\n                  \n                    OGILA Tag - Surf Related Boardshort 21\" - Black\n                  \n                ",
+          "href": "/products/afends-tag-surf-related-recycled-boardshort-21-inch-black"
+        },
+        {
+          "text": "\n                  \n                    OGILA Mirror - Swim Short 22\" - Black\n                  \n                ",
+          "href": "/products/afends-mirror-recycled-swim-short-22-inch-black"
+        },
+        {
+          "text": "\n                  \n                    Forum - Surf Related Boardshort 22\" - Burgundy\n                  \n                ",
+          "href": "/products/afends-mens-forum-hemp-surf-related-boardshort-20-burgundy"
+        },
+        {
+          "text": "\n                  \n                    House Related - Cargo Swim Short 21\" - Black\n                  \n                ",
+          "href": "/products/afends-mens-house-related-cargo-swim-short-20-inch-black"
+        },
+        {
+          "text": "\n                  \n                    Forum - Surf Related Boardshort 22\" - Pine\n                  \n                ",
+          "href": "/products/afends-mens-forum-hemp-surf-related-boardshort-20-pine"
+        },
+        {
+          "text": "\n                  \n                    Forum - Surf Related V2 Boardshort 22\" - Black\n                  \n                ",
+          "href": "/products/afends-mens-forum-hemp-surf-related-v2-boardshort-22-inch-black"
+        },
+        {
+          "text": "\n                  \n                    Forum - Surf Related V2 Boardshort 22\" - Black Stripe\n                  \n                ",
+          "href": "/products/afends-mens-forum-hemp-surf-related-v2-boardshort-22-inch-black-stripe"
+        },
+        {
+          "text": "\n                  \n                    OGILA Powell - Short Sleeve Shirt - Red Check\n                  \n                ",
+          "href": "/products/afends-powell-organic-short-sleeve-shirt-red-check"
+        },
+        {
+          "text": "\n                  \n                    OGILA Club - Knit Polo Shirt - Blue Stripe\n                  \n                ",
+          "href": "/products/afends-club-organic-knit-polo-shirt-blue-stripe"
+        },
+        {
+          "text": "\n                  \n                    Equipment - Workwear Short Sleeve Shirt - Coffee\n                  \n                ",
+          "href": "/products/afends-mens-equipment-workwear-short-sleeve-shirt-coffee"
+        },
+        {
+          "text": "\n                  \n                    Cora - Knit Polo Shirt - Coffee Stripe\n                  \n                ",
+          "href": "/products/afends-mens-cora-knit-polo-shirt-coffee-stripe"
+        },
+        {
+          "text": "\n                  \n                    Club - Knit Polo Shirt - Club Stripe\n                  \n                ",
+          "href": "/products/afends-club-organic-knit-polo-shirt-multi"
+        },
+        {
+          "text": "\n                  \n                    Club - Knit Polo Shirt - Black / White\n                  \n                ",
+          "href": "/products/afends-mens-club-knit-polo-shirt-black-white"
+        },
+        {
+          "text": "\n                  \n                    Darkness - Long Sleeve Shirt - Black Check\n                  \n                ",
+          "href": "/products/afends-mens-darkness-recycled-long-sleeve-shirt-black-check"
+        },
+        {
+          "text": "\n                  \n                    Constellation - Short Sleeve Shirt - Slate Blue\n                  \n                ",
+          "href": "/products/afends-constellation-organic-short-sleeve-shirt-slate-blue"
+        },
+        {
+          "text": "\n                  \n                    OGILA Rise N' Shine Harper - Workwear Short 24\" - Black Camo\n                  \n                ",
+          "href": "/products/afends-rise-n-shine-harper-organic-workwear-short-24-inch-black-camo"
+        },
+        {
+          "text": "\n                  \n                    Ninety Eights - Oversized Short 21\" - Black\n                  \n                ",
+          "href": "/products/afends-ninety-eights-recycled-oversized-short-21-inch-black"
+        },
+        {
+          "text": "\n                  \n                    Ninety Eights - Oversized Short 21\" - Boa\n                  \n                ",
+          "href": "/products/afends-ninety-eights-recycled-oversized-short-21-inch-sand"
+        },
+        {
+          "text": "\n                  \n                    Summit - Pleated Cargo Short 22\" - Washed Sycamore\n                  \n                ",
+          "href": "/products/afends-mens-summit-recycled-pleated-cargo-short-22-inch-washed-sycamore"
+        },
+        {
+          "text": "\n                  \n                    Pollet - Baggy Pleated Short 24\" - Washed Black\n                  \n                ",
+          "href": "/products/afends-pollet-organic-baggy-pleated-short-24-inch-washed-black"
+        },
+        {
+          "text": "\n                  \n                    Equipment - Cargo Short 22\" - Coffee\n                  \n                ",
+          "href": "/products/afends-mens-equipment-cargo-short-22-inch-coffee"
+        },
+        {
+          "text": "\n                  \n                    Ninety Eights - Oversized Cargo Short 21\" - Coffee\n                  \n                ",
+          "href": "/products/afends-ninety-eights-organic-oversized-cargo-short-21-inch-coffee"
+        },
+        {
+          "text": "\n                  \n                    Pollet - Baggy Pleated Short 24\" - Washed Slate Blue\n                  \n                ",
+          "href": "/products/afends-mens-pollet-baggy-pleated-short-24-washed-slate-blue"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "text": "OGILA NEWS .\n\nOGILA NEWS .\n\nOGILA NEWS .\n\nOGILA NEWS .\n\nOGILA NEWS .\n\nOGILA NEWS .\n\nOGILA NEWS .\n\nOGILA NEWS .\n\nOGILA NEWS .\n\nOGILA NEWS .\n\nOGILA NEWS .\n\nOGILA NEWS .",
+      "images": [],
+      "links": [],
+      "videos": []
+    },
+    {
+      "text": "",
+      "images": [
+        {
+          "src": "/assets/b12c6801330552.jpg",
+          "alt": "DECEMBER CAPSULE '26 - WOMENS"
+        },
+        {
+          "src": "/assets/71d9dc6611339b.jpg",
+          "alt": "DECEMBER CAPSULE '26 - MENS"
+        },
+        {
+          "src": "/assets/73564fe0d8d461.jpg",
+          "alt": "FROM HEMP PLANT TO CLOTHING"
+        },
+        {
+          "src": "/assets/f2886b9f30a24c.jpg",
+          "alt": "INTRODUCING OUR NEW FABRIC: HEMP MACEL"
+        },
+        {
+          "src": "/assets/4e7c0be6d5bdd7.jpg",
+          "alt": "20 YEARS OF OGILA PARTY"
+        },
+        {
+          "src": "/assets/d7e2c78394097e.jpg",
+          "alt": "CREATE NOT DESTROY - GIOVANNI"
+        },
+        {
+          "src": "/assets/b43bb9279ccbf3.jpg",
+          "alt": "GRILLIONAIRE"
+        },
+        {
+          "src": "/assets/b61bcceff7d281.jpg",
+          "alt": "OGILA IN TOKYO"
+        },
+        {
+          "src": "/assets/ae898328ddb7b6.jpg",
+          "alt": "CREATE NOT DESTROY - LIAH HERZER"
+        },
+        {
+          "src": "/assets/3057475d91346e.jpg",
+          "alt": "SEASON 4. 2026 LOOKBOOK"
+        },
+        {
+          "src": "/assets/f0f61f0c000b43.jpg",
+          "alt": "SWIM '26 - DROP 2"
+        },
+        {
+          "src": "/assets/d39d68f550f3b2.jpg",
+          "alt": "SEPTEMBER CAPSULE 26’ - DROP 2"
+        },
+        {
+          "src": "/assets/f719b4ac2c1885.jpg",
+          "alt": "HARRY SURFS CHINA WAVE POOL"
+        },
+        {
+          "src": "/assets/586f31dd0b9099.jpg",
+          "alt": "SEPTEMBER CAPSULE 2026 - MENS"
+        },
+        {
+          "src": "/assets/0da224702cde0d.jpg",
+          "alt": "WELCOME TO THE TEAM: BEN SADDLETON"
+        }
+      ],
+      "links": [
+        {
+          "text": "",
+          "href": "/blogs/behind-the-brand/december-capsule-26-womens"
+        },
+        {
+          "text": "",
+          "href": "/blogs/behind-the-brand/december-capsule-26-mens"
+        },
+        {
+          "text": "",
+          "href": "/blogs/behind-the-brand/from-hemp-plant-to-clothing"
+        },
+        {
+          "text": "",
+          "href": "/blogs/behind-the-brand/introducing-our-new-fabric-hemp-macel"
+        },
+        {
+          "text": "",
+          "href": "/blogs/behind-the-brand/20-years-of-afends-party"
+        },
+        {
+          "text": "",
+          "href": "/blogs/behind-the-brand/create-not-destroy-giovanni"
+        },
+        {
+          "text": "",
+          "href": "/blogs/behind-the-brand/grillionaire"
+        },
+        {
+          "text": "",
+          "href": "/blogs/behind-the-brand/afends-in-tokyo"
+        },
+        {
+          "text": "",
+          "href": "/blogs/behind-the-brand/liah-herzer-swim"
+        },
+        {
+          "text": "",
+          "href": "/blogs/behind-the-brand/season-4-2026"
+        },
+        {
+          "text": "",
+          "href": "/blogs/behind-the-brand/s426-swim"
+        },
+        {
+          "text": "",
+          "href": "/blogs/behind-the-brand/september-capsule-26-drop-2"
+        },
+        {
+          "text": "",
+          "href": "/blogs/behind-the-brand/harry-surfs-china-wave-pool"
+        },
+        {
+          "text": "",
+          "href": "/blogs/behind-the-brand/september-capsule-2026-mens"
+        },
+        {
+          "text": "",
+          "href": "/blogs/behind-the-brand/welcome-to-the-team-ben-saddleton"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "text": "QUESTION EVERYTHING\nHEMP REVOLUTION\nCULTIVATING CHANGE\nKEEP IT KETTLE-ISH",
+      "images": [
+        {
+          "src": "/assets/33d866d000680f.jpg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/cc286245c10dc0.jpg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/95369df538d6a3.jpg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/e3b174a28af643.jpg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/2113fcf61606d1.jpg",
+          "alt": ""
+        }
+      ],
+      "links": [],
+      "videos": []
+    }
+  ],
+  "logos": [
+    "/assets/ogila-logo.svg"
+  ],
+  "footerLinks": [
+    {
+      "text": "Contact Us",
+      "href": "/pages/contact"
+    },
+    {
+      "text": "Delivery & Shipping",
+      "href": "/pages/shipping"
+    },
+    {
+      "text": "Returns",
+      "href": "/pages/returns"
+    },
+    {
+      "text": "Start A Return",
+      "href": "https://afends.loopreturns.com/#/"
+    },
+    {
+      "text": "Size Guide",
+      "href": "/pages/size-guide"
+    },
+    {
+      "text": "Care Guide",
+      "href": "/pages/sustainability-care"
+    },
+    {
+      "text": "Our Fibres",
+      "href": "/pages/sustainability-fibres"
+    },
+    {
+      "text": "FAQ",
+      "href": "https://afends.gorgias.help/en-US"
+    },
+    {
+      "text": "Gift Cards",
+      "href": "/products/afends-gift-card"
+    },
+    {
+      "text": "About Us",
+      "href": "https://afends.com/pages/inside-afends"
+    },
+    {
+      "text": "Concept Stores",
+      "href": "/pages/concept-stores"
+    },
+    {
+      "text": "Sustainability",
+      "href": "/pages/for-the-people"
+    },
+    {
+      "text": "Blogs",
+      "href": "https://afends.com/blogs/behind-the-brand"
+    },
+    {
+      "text": "Careers",
+      "href": "/pages/careers"
+    },
+    {
+      "text": "Instagram",
+      "href": "http://instagram.com/afends"
+    },
+    {
+      "text": "Facebook",
+      "href": "https://www.facebook.com/Afends"
+    },
+    {
+      "text": "Youtube",
+      "href": "https://www.youtube.com/channel/UCPJle1DZ-kR20VJCFhRswLg"
+    },
+    {
+      "text": "Pinterest",
+      "href": "http://www.pinterest.com/afends/"
+    },
+    {
+      "text": "Tiktok",
+      "href": "https://www.tiktok.com/@afends"
+    },
+    {
+      "text": "OGILA",
+      "href": "/"
+    },
+    {
+      "text": "TERMS & CONDITIONS",
+      "href": "/pages/terms-conditions"
+    },
+    {
+      "text": "PRIVACY POLICY",
+      "href": "/pages/privacy-policy"
+    }
+  ]
+}
