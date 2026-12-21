@@ -25,11 +25,6 @@ export default function Icon({ name, size = 22, className = "" }) {
           <path d="M5 8h14l1 13H4L5 8Z" />
           <path d="M8 8V6a4 4 0 0 1 8 0v2" />
         </>
-      ) : name === "user" ? (
-        <>
-          <circle cx="12" cy="6" r="3" />
-          <path d="M5 21v-3a7 7 0 0 1 14 0v3H5Z" />
-        </>
       ) : name === "menu" ? (
         <path d="M3 7h18M3 16h18" />
       ) : name === "external" ? (
@@ -57,6 +52,15 @@ export default function Icon({ name, size = 22, className = "" }) {
         <>
           <rect x="2.5" y="5" width="19" height="14" rx="2" />
           <path d="M3 9h18M6 15h4" />
+        </>
+      ) : name === "bank" ? (
+        <>
+          <path d="m3 8 9-5 9 5H3ZM5 11v7m7-7v7m7-7v7M3 21h18" />
+        </>
+      ) : name === "phone" ? (
+        <>
+          <rect x="6" y="2" width="12" height="20" rx="2" />
+          <path d="M10 5h4M11 19h2" />
         </>
       ) : name === "apple" ? (
         <path d="M16 5c1-1 1.5-2 1.4-3-1.2.1-2.5.8-3.3 1.7-.8.8-1.3 1.9-1.2 3 1.2.1 2.3-.6 3.1-1.7ZM19.5 15.6c-.4 1-1 2.1-1.8 3.2-.8 1.1-1.7 2.3-3 2.3-1.2 0-1.5-.7-3-.7s-1.8.7-2.9.7c-1.3 0-2.2-1.1-3.1-2.3C3.8 16.3 2.5 12.6 3.5 10c.7-1.9 2.2-3.1 4-3.1 1.3 0 2.2.8 3 .8.8 0 1.9-.9 3.4-.8 1.3 0 2.5.6 3.3 1.7-2.8 1.6-2.4 5.2.3 6.5.6.4 1.3.6 2 .5Z" fill="currentColor" stroke="none" />

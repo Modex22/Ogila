@@ -1,6 +1,5 @@
 import React from "react";
 import { useEffect, useRef } from "react";
-import { footerLinks } from "../../data/storefront.js";
 import Icon from "../common/Icon.jsx";
 import Newsletter from "./Newsletter.jsx";
 import AppLink from "../common/AppLink.jsx";
@@ -24,18 +23,10 @@ export default function Footer() {
           [
             "CULTURE & STORES",
             "About us",
-            "Concept stores",
-            "Sustainability",
-            "Blogs",
-            "Careers",
           ],
           [
             "CONNECT",
             "Instagram",
-            "Facebook",
-            "YouTube",
-            "Pinterest",
-            "TikTok",
           ],
         ].map((col) => (
           <details key={col[0]} open>
@@ -45,6 +36,7 @@ export default function Footer() {
               <Icon name="minus" size={18} className="footer-collapse" />
             </summary>
             {col.slice(1).map((t) => {
+              if (t === "About us") return <AppLink key={t} to="/pages/about">ABOUT US <Icon name="arrow-right" size={12} /></AppLink>;
               const supportLink = supportLinks.find(
                 (link) => link.label.toLowerCase() === t.toLowerCase(),
               );
@@ -57,16 +49,7 @@ export default function Footer() {
               return (
                 <a
                   key={t}
-                  href={
-                    t === "Instagram"
-                      ? brand.instagram.url
-                      : new URL(
-                          footerLinks.find(
-                            (x) => x.text.toLowerCase() === t.toLowerCase(),
-                          )?.href || "/",
-                          "https://afends.com",
-                        ).href
-                  }
+                  href={brand.instagram.url}
                   target="_blank"
                   rel="noreferrer"
                 >
@@ -83,32 +66,30 @@ export default function Footer() {
       </div>
       <div className="footer-bottom">
         <div>
-          <div className="payments">
+          <div className="payments" role="group" aria-label="Paystack payment methods">
             <span>VISA</span>
             <span aria-label="Mastercard" role="img">
               <Icon name="mastercard" size={24} />
             </span>
-            <span aria-label="Credit or debit card" role="img">
-              <Icon name="card" size={22} />
+            <span>Verve</span>
+            <span>
+              <Icon name="bank" size={22} /> Bank Transfer
             </span>
-            <span>PayPal</span>
-            <span>zip</span>
-            <span aria-label="Apple Pay" role="img">
-              <Icon name="apple" size={22} /> Pay
+            <span>
+              <Icon name="phone" size={20} /> USSD
             </span>
-            <span>G Pay</span>
-            <span>shop Pay</span>
+            <span>Paystack</span>
           </div>
           <p>
-            QUESTION EVERYTHING © 2026 OGILA PTY LTD · TERMS & CONDITIONS ·
+            OGILA COMMUNITY © 2026 OGILA · TERMS & CONDITIONS ·
             PRIVACY POLICY
           </p>
         </div>
         <em>
-          OGILA acknowledges the Bundjalung people as the traditional custodians
-          of country that we live and work on today. We pay our respects to
-          elders past and present and extend that respect to all aboriginal and
-          Torres Strait Islander people today.
+          OGILA is a community shaped by creativity, individuality and connection.
+          We celebrate the people who bring their own stories and perspectives
+          to what they wear. Together, we make space for self-expression,
+          shared inspiration and a sense of belonging.
         </em>
       </div>
     </footer>

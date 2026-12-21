@@ -18,7 +18,8 @@ try {
     assert.equal(await footer.locator("details").count(), 3);
     assert.equal(await footer.locator(".payments svg").count(), 3);
     assert.equal(await footer.locator(".payments").getByRole("img", { name: "Mastercard" }).count(), 1);
-    assert.equal(await footer.locator(".payments").getByRole("img", { name: "Apple Pay" }).count(), 1);
+    assert.equal(await footer.getByRole("group", { name: "Paystack payment methods" }).count(), 1);
+    assert.equal(await footer.locator(".payments").getByText("Paystack", { exact: true }).count(), 1);
     assert.equal(await page.locator(".hero-copy a svg").count(), 1);
     assert.equal(await page.locator(".pause-video svg").count(), 1);
     assert.equal(await page.locator(".best a svg").count(), 2);

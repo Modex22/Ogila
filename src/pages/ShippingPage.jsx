@@ -68,6 +68,32 @@ export default function ShippingPage() {
           </details>
         ))}
       </section>
+      <section className="support-packaging" aria-labelledby="packaging-title">
+        <p className="support-eyebrow">CONSIDERED PACKAGING</p>
+        <h2 id="packaging-title">Wrapped with a second life in mind.</h2>
+        <p>
+          OGILA parcels are carefully packed using recycled newspaper. It is
+          lightweight, protective and gives existing paper another useful life
+          before it is recycled again. Choosing newspaper over extra plastic
+          helps reduce waste and supports a more circular way of getting your
+          order to you.
+        </p>
+        <div className="support-packaging-grid">
+          {[
+            "ogila.house_1752168467_3673777831732703144_74089605528.jpg",
+            "ogila.house_1752168467_3673777831732714697_74089605528.jpg",
+            "ogila.house_1752168467_3673777831732786311_74089605528.jpg",
+            "ogila.house_1752168467_3673777831732808237_74089605528.jpg",
+          ].map((filename, index) => (
+            <img
+              key={filename}
+              src={`/assets/packaging/${filename}`}
+              alt={`OGILA order wrapped in recycled newspaper ${index + 1}`}
+              loading="lazy"
+            />
+          ))}
+        </div>
+      </section>
       <div className="support-help">
         <h2>Still need a hand?</h2>
         <AppLink className="support-inline-link" to="/pages/contact">

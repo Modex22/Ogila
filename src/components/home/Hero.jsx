@@ -1,4 +1,4 @@
-import React, { useRef, useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import { sections } from "../../data/storefront.js";
 import AppLink from "../common/AppLink.jsx";
 import Icon from "../common/Icon.jsx";
@@ -9,16 +9,28 @@ export default function Hero() {
     !window.matchMedia("(prefers-reduced-motion: reduce)").matches,
   );
   const [playing, setPlaying] = useState(false);
+  const [clipIndex, setClipIndex] = useState(0);
+  const wantsPlayback = useRef(autoPlay);
   const media = useRef(null);
   const { video, poster } = sections[0].campaign;
+  const playlist = [video, "/assets/ogila-hero-02.mp4"];
+
+  useEffect(() => {
+    const player = media.current;
+    player.muted = true;
+    player.volume = 0;
+    if (wantsPlayback.current) player.play().catch(() => setPlaying(false));
+  }, [clipIndex]);
 
   function togglePlayback() {
     const player = media.current;
     if (!player) return;
     if (player.paused) {
+      wantsPlayback.current = true;
       player.muted = true;
       player.play().catch(() => setPlaying(false));
     } else {
+      wantsPlayback.current = false;
       player.pause();
     }
   }
@@ -33,14 +45,14 @@ export default function Hero() {
         <video
           ref={media}
           className="hero-media"
-          src={video}
+          src={playlist[clipIndex]}
           poster={poster}
           aria-label="OGILA campaign video"
           autoPlay={autoPlay}
           muted
-          loop
           playsInline
           preload="auto"
+          onEnded={() => setClipIndex(index => (index + 1) % playlist.length)}
           onLoadedMetadata={() => {
             media.current.muted = true;
             media.current.volume = 0;

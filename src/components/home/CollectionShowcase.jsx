@@ -4,14 +4,8 @@ import AppLink from "../common/AppLink.jsx";
 import Icon from "../common/Icon.jsx";
 import { products, sections } from "../../data/storefront.js";
 import { womenCategories } from "../../data/womens.js";
+import { menCategories } from "../../data/mens.js";
 import ProductCard from "../catalog/ProductCard.jsx";
-
-const mensPatterns = {
-  TEES: "tee",
-  BOARDSHORTS: "boardshort",
-  SHIRTS: "shirt",
-  SHORTS: "short",
-};
 
 export default function CollectionShowcase({ gender, index }) {
   const [tab, setTab] = useState("SHOP BY COLLECTION");
@@ -19,12 +13,12 @@ export default function CollectionShowcase({ gender, index }) {
   const tabs =
     gender === "womens"
       ? ["SHOP BY COLLECTION", ...womenCategories]
-      : ["SHOP BY COLLECTION", "TEES", "BOARDSHORTS", "SHIRTS", "SHORTS"];
+      : ["SHOP BY COLLECTION", ...menCategories];
   const matches = (p) =>
     tab === "SHOP BY COLLECTION" ||
     (gender === "womens"
       ? p.category === tab
-      : new RegExp(mensPatterns[tab], "i").test(p.name));
+      : p.category === tab);
   const list = products.filter((p) => p.gender === gender && matches(p));
   return (
     <section className="merch" data-section={gender}>

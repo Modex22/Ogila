@@ -1,8 +1,8 @@
 import React from "react";
 import Hero from "../components/home/Hero.jsx";
 import BestSellers from "../components/home/BestSellers.jsx";
-import NewsSection from "../components/home/NewsSection.jsx";
 import BrandValues from "../components/home/BrandValues.jsx";
+import NewsSection from "../components/home/NewsSection.jsx";
 import CollectionShowcase from "../components/home/CollectionShowcase.jsx";
 export default function HomePage() {
   return (

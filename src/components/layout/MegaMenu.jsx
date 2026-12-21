@@ -8,10 +8,11 @@ export default function MegaMenu() {
   return (
     <div className="mega" onMouseLeave={() => setMenu("")}>
       <div className="mega-links">
+        {menu === "CULTURE" && <div><AppLink to="/pages/community-gallery" className="ogila-news">OGILA GALLERY</AppLink></div>}
         {(menu === "CULTURE"
           ? [
-              ["NEWS", ...sections[5].images.slice(0, 5).map((i) => i.alt)],
-              ["INSIDE OGILA", "About the brand", "Stores", "Sustainability"],
+              ["OGILA NEWS", "Community Outreach"],
+              ["About us"],
             ]
           : [
               menu === "WOMENS"
@@ -20,17 +21,14 @@ export default function MegaMenu() {
               menu === "WOMENS"
                 ? ["Dresses", "Skirts", "Tops"]
                 : [
-                    "All Tops",
-                    "Tees",
                     "Shirts",
-                    "Long Sleeves",
-                    "Jumpers & Hoodies",
-                    "Jackets",
+                    "Tees",
+                    "Hoodies",
+                    "Tanks",
                   ],
               menu === "WOMENS"
                 ? ["Pants", "Shorts", "Sets", "Jumpsuits"]
-                : ["All Bottoms", "Skirts", "Shorts", "Pants", "Jeans"],
-              menu === "WOMENS" ? [] : ["Accessories", "Headwear", "Sale"],
+                : ["Shorts"],
             ]
         ).map((col, i) => (
           <div key={i}>
@@ -38,8 +36,10 @@ export default function MegaMenu() {
               <AppLink
                 key={t}
                 to={
-                  menu === "CULTURE"
-                    ? "/blogs/behind-the-brand"
+                  t === "About us" ? "/pages/about" : t === "Community Outreach"
+                    ? "/news/community-outreach"
+                    : menu === "CULTURE"
+                    ? "/pages/community-outreach"
                     : collectionPath(menu.toLowerCase(), t)
                 }
               >

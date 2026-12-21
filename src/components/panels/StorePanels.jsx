@@ -5,13 +5,11 @@ import QuickAddPanel from "./QuickAddPanel.jsx";
 import SearchPanel from "./SearchPanel.jsx";
 import BagPanel from "./BagPanel.jsx";
 import RegionPanel from "./RegionPanel.jsx";
-import AccountPanel from "./AccountPanel.jsx";
 import MobileMenuPanel from "./MobileMenuPanel.jsx";
 const panels = {
   search: SearchPanel,
   bag: BagPanel,
   region: RegionPanel,
-  account: AccountPanel,
   menu: MobileMenuPanel,
 };
 export default function StorePanels() {

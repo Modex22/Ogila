@@ -19,12 +19,13 @@ export default function Header() {
           {["WOMENS", "MENS", "CULTURE"].map((n) => (
             <button
               key={n}
+              className={n === "CULTURE" ? "ogila-news" : undefined}
               onMouseEnter={() => setMenu(n)}
               onFocus={() => setMenu(n)}
               onClick={() => setMenu(menu === n ? "" : n)}
               aria-expanded={menu === n}
             >
-              {n}
+              {n === "CULTURE" ? "OGILA NEWS" : n}
             </button>
           ))}
         </div>
@@ -49,12 +50,6 @@ export default function Header() {
             onClick={() => setPanel("search")}
           >
             <Icon name="search" />
-          </button>
-          <button
-            aria-label="Account information"
-            onClick={() => setPanel("account")}
-          >
-            <Icon name="user" />
           </button>
           <button aria-label="Shopping bag" onClick={() => setPanel("bag")}>
             <Icon name="bag" />

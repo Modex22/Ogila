@@ -6,7 +6,7 @@ export default function MobileMenuPanel() {
     <>
       <h2>EXPLORE</h2>
       {["womens", "mens"].map((g) => (
-        <details open key={g}>
+        <details key={g}>
           <summary>{g.toUpperCase()}</summary>
           {(g === "womens" ? [
             "New Arrivals", "Best Sellers", "Shop All", "Dresses", "Skirts",
@@ -21,7 +21,8 @@ export default function MobileMenuPanel() {
           ))}
         </details>
       ))}
-      <AppLink to="/blogs/behind-the-brand">CULTURE</AppLink>
+      <AppLink to="/blogs/behind-the-brand" className="ogila-news">OGILA NEWS</AppLink>
+      <AppLink to="/pages/community-gallery" className="ogila-news ogila-gallery-link">OGILA GALLERY</AppLink>
     </>
   );
 }

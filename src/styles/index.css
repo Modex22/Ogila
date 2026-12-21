@@ -5,3 +5,22 @@
 @import "./panels.css";
 @import "./responsive.css";
 @import "./support.css";
+@import "./gallery.css";
+@import "./about.css";
+
+@font-face {
+  font-family: "Chewy";
+  src: url("/assets/fonts/Chewy-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+.desktop-nav button.ogila-news,
+a.ogila-news {
+  font-family: "Chewy", sans-serif;
+  font-size: 38px;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  line-height: 1.2;
+}

@@ -5,6 +5,7 @@ import Icon from "../components/common/Icon.jsx";
 import ProductCard from "../components/catalog/ProductCard.jsx";
 import { products } from "../data/storefront.js";
 import { getWomenCategory, womenCategories } from "../data/womens.js";
+import { menCategories } from "../data/mens.js";
 import { formatCollectionTitle } from "../utils/routes.js";
 import { useStore } from "../context/StoreContext.jsx";
 export default function CollectionPage() {
@@ -17,14 +18,16 @@ export default function CollectionPage() {
   let list = products.filter((p) => p.gender === gender);
   const types = gender === "womens"
     ? ["All", ...womenCategories]
-    : ["All", "Dress", "Top", "Skirt", "Tee", "Shirt", "Short", "Pant"];
+    : ["All", ...menCategories];
   const inferred = gender === "womens"
     ? slug.split("-").map(getWomenCategory).find(Boolean)
-    : types.find((t) => t !== "All" && slug.includes(t.toLowerCase()));
+    : menCategories.find((category) =>
+        slug.includes(category.toLowerCase()),
+      );
   if (filter !== "All" || inferred)
     list = list.filter((p) => gender === "womens"
       ? p.category === (filter !== "All" ? filter : inferred)
-      : p.name.toLowerCase().includes((filter !== "All" ? filter : inferred).toLowerCase()));
+      : p.category === (filter !== "All" ? filter : inferred));
   if (sort === "A–Z")
     list = [...list].sort((a, b) => a.name.localeCompare(b.name));
   if (sort.includes("Price"))
@@ -32,8 +35,9 @@ export default function CollectionPage() {
       (a, b) => a.priceAmount - b.priceAmount,
     );
   if (sort === "Price: high to low") list.reverse();
-  const groups = gender === "womens" && filter === "All" && !inferred && sort === "Featured"
-    ? womenCategories.map((category) => ({
+  const categories = gender === "womens" ? womenCategories : menCategories;
+  const groups = filter === "All" && !inferred && sort === "Featured"
+    ? categories.map((category) => ({
         category,
         products: list.filter((p) => p.category === category),
       })).filter((group) => group.products.length)

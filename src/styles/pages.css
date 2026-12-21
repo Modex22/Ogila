@@ -3,6 +3,47 @@
   padding: 118px 20px 60px;
   min-height: 70vh;
 }
+.outreach-page > h1 {
+  max-width: 900px;
+  font-size: clamp(38px, 7vw, 92px);
+  line-height: 0.95;
+  letter-spacing: -0.05em;
+  margin: 12px 0 44px;
+}
+.outreach-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(280px, 0.65fr);
+  gap: clamp(24px, 5vw, 72px);
+  align-items: start;
+}
+.outreach-images {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+.outreach-images img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  display: block;
+}
+.outreach-copy {
+  border-top: 1px solid currentColor;
+  padding-top: 24px;
+}
+.outreach-copy h2 {
+  font-size: clamp(28px, 3vw, 44px);
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  margin: 0 0 24px;
+}
+.outreach-copy p:not(.support-eyebrow) {
+  line-height: 1.7;
+  margin-bottom: 18px;
+}
+.news-index > h1 {
+  margin-bottom: 36px;
+}
 .breadcrumbs {
   font-size: 11px;
   color: #555;
