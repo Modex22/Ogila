@@ -28,14 +28,14 @@ try {
       ["SHOP BY COLLECTION", "DRESSES", "SKIRTS", "TOPS", "PANTS", "SHORTS", "SETS", "JUMPSUITS"],
     );
     const hero = page.locator(".hero");
-    const heroLink = hero.getByRole("link", { name: "Shop new arrivals" });
+    const heroLink = hero.getByRole("link", { name: "Shop bags" });
     assert.equal(
       await hero.getByRole("heading", { level: 1 }).textContent(),
       "OGILA COMMUNITY",
     );
     assert.equal(
       await heroLink.getAttribute("href"),
-      "/collections/womens-new-arrivals",
+      "/collections/bags",
     );
     assert.equal(await heroLink.locator(".hero-media").count(), 1);
     assert.deepEqual(
@@ -115,8 +115,8 @@ try {
     await page.waitForTimeout(200);
     assert.equal(await heroMedia.evaluate(video => video.currentTime), pausedTime);
     assert.equal(await heroMedia.evaluate(video => video.muted), true);
-    await page.getByRole("link", { name: "Shop new arrivals" }).click();
-    assert.match(page.url(), /\/collections\/womens-new-arrivals$/);
+    await page.getByRole("link", { name: "Shop bags" }).click();
+    assert.match(page.url(), /\/collections\/bags$/);
     await page.goto("http://localhost:4173");
     await page.getByRole("button", { name: "DRESSES", exact: true }).click();
     await page

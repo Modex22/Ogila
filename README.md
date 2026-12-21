@@ -20,7 +20,7 @@ Open http://localhost:4173.
 
 ## Included
 
-- Responsive homepage with a muted, looping campaign video and a pause control, merchandising panels, collections, editorial images and footer.
+- Responsive homepage with a muted, looping campaign video and a pause control; clicking the video or SHOP NOW opens the Shop All Bags page. Includes merchandising panels, collections, editorial images and footer.
 - 8 supplied bags grouped by type, 16 supplied women’s products grouped by category, 24 captured men’s products, and local images/videos in `public/assets`.
 - Collection and product routes, product filtering/sorting, hover images and quick add.
 - Search, size validation, shopping-bag quantities/removal and localStorage persistence.

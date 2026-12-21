@@ -29,6 +29,16 @@ try {
     const section = page.locator('[data-section="bags"]');
     assert.deepEqual(await page.locator("main > section").evaluateAll((sections) =>
       sections.slice(0, 3).map((item) => item.dataset.section)), ["hero", "bags", "womens"]);
+    assert.equal(await page.getByRole("link", { name: "SHOP NOW", exact: true }).getAttribute("href"), "/collections/bags");
+    await page.locator(".hero-media").click();
+    await page.locator(".collection-page").waitFor();
+    assert.equal(new URL(page.url()).pathname, "/collections/bags");
+    assert.equal(await page.locator(".catalog .product-card").count(), 8);
+    await page.goto(base, { waitUntil: "domcontentloaded" });
+    await page.getByRole("link", { name: "SHOP NOW", exact: true }).click();
+    await page.locator(".collection-page").waitFor();
+    assert.equal(new URL(page.url()).pathname, "/collections/bags");
+    await page.goto(base, { waitUntil: "domcontentloaded" });
     assert.equal(await section.locator(".product-card").count(), 8);
     assert.deepEqual(await section.locator(".mobile-tabs option").allTextContents(), ["SHOP BY COLLECTION", ...bagCategories]);
     if (width === 390) {

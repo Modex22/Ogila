@@ -1,5 +1,6 @@
 import React, { useEffect, useRef, useState } from "react";
 import { sections } from "../../data/storefront.js";
+import { collectionPath } from "../../utils/routes.js";
 import AppLink from "../common/AppLink.jsx";
 import Icon from "../common/Icon.jsx";
 
@@ -39,9 +40,9 @@ export default function Hero() {
   return (
     <section className="hero" data-section="hero">
       <AppLink
-        to="/collections/womens-new-arrivals"
+        to={collectionPath("bags", "Shop All")}
         className="hero-link"
-        aria-label="Shop new arrivals"
+        aria-label="Shop bags"
       >
         <video
           ref={media}
@@ -64,7 +65,7 @@ export default function Hero() {
       </AppLink>
       <div className="hero-copy">
         <h1>OGILA COMMUNITY</h1>
-        <AppLink to="/collections/womens-new-arrivals">SHOP NOW <Icon name="play" size={12} /></AppLink>
+        <AppLink to={collectionPath("bags", "Shop All")}>SHOP NOW <Icon name="play" size={12} /></AppLink>
       </div>
       <button
         className="pause-video"
