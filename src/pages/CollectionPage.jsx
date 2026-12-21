@@ -4,6 +4,7 @@ import AppLink from "../components/common/AppLink.jsx";
 import Icon from "../components/common/Icon.jsx";
 import ProductCard from "../components/catalog/ProductCard.jsx";
 import { products } from "../data/storefront.js";
+import { bagCategories } from "../data/bags.js";
 import { getWomenCategory, womenCategories } from "../data/womens.js";
 import { menCategories } from "../data/mens.js";
 import { formatCollectionTitle } from "../utils/routes.js";
@@ -13,21 +14,20 @@ export default function CollectionPage() {
   const [sort, setSort] = useState("Featured"),
     [filter, setFilter] = useState("All"),
     [show, setShow] = useState(false);
-  const gender = url.includes("womens") ? "womens" : "mens";
+  const gender = url.split("/")[2]?.split("-").includes("bags") ? "bags"
+    : url.includes("womens") ? "womens" : "mens";
   const slug = url.split("/").pop();
   let list = products.filter((p) => p.gender === gender);
-  const types = gender === "womens"
-    ? ["All", ...womenCategories]
-    : ["All", ...menCategories];
+  const categories = gender === "bags" ? bagCategories
+    : gender === "womens" ? womenCategories : menCategories;
+  const types = ["All", ...categories];
   const inferred = gender === "womens"
     ? slug.split("-").map(getWomenCategory).find(Boolean)
-    : menCategories.find((category) =>
-        slug.includes(category.toLowerCase()),
+    : categories.find((category) =>
+        slug.includes(category.toLowerCase().replaceAll(" ", "-")),
       );
   if (filter !== "All" || inferred)
-    list = list.filter((p) => gender === "womens"
-      ? p.category === (filter !== "All" ? filter : inferred)
-      : p.category === (filter !== "All" ? filter : inferred));
+    list = list.filter((p) => p.category === (filter !== "All" ? filter : inferred));
   if (sort === "A–Z")
     list = [...list].sort((a, b) => a.name.localeCompare(b.name));
   if (sort.includes("Price"))
@@ -35,7 +35,6 @@ export default function CollectionPage() {
       (a, b) => a.priceAmount - b.priceAmount,
     );
   if (sort === "Price: high to low") list.reverse();
-  const categories = gender === "womens" ? womenCategories : menCategories;
   const groups = filter === "All" && !inferred && sort === "Featured"
     ? categories.map((category) => ({
         category,

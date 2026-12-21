@@ -5,10 +5,10 @@ export default function MobileMenuPanel() {
   return (
     <>
       <h2>EXPLORE</h2>
-      {["womens", "mens"].map((g) => (
+      {["bags", "womens", "mens"].map((g) => (
         <details key={g}>
           <summary>{g.toUpperCase()}</summary>
-          {(g === "womens" ? [
+          {(g === "bags" ? ["Shop All", "Hobo Bags", "Tote Bags", "Pouches"] : g === "womens" ? [
             "New Arrivals", "Best Sellers", "Shop All", "Dresses", "Skirts",
             "Tops", "Pants", "Shorts", "Sets", "Jumpsuits",
           ] : [

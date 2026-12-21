@@ -1,23 +1,21 @@
 import React from "react";
-import { sections } from "../../data/storefront.js";
+import ValueIcon from "./ValueIcon.jsx";
+
+const values = [
+  { icon: "community", label: "COMMUNITY" },
+  { icon: "recycling", label: "RECYCLING" },
+  { icon: "resourcefulness", label: "RESOURCEFULNESS" },
+  { icon: "reuse", label: "REUSABLE DESIGN" },
+  { icon: "creativity", label: "CREATIVITY" },
+];
 
 export default function BrandValues() {
   return (
-    <section className="values" data-section="values">
-      {sections[6].images.map((im, i) => (
-        <div key={im.src}>
-          <img src={im.src} alt="" />
-          <b>
-            {
-              [
-                "QUESTION EVERYTHING",
-                "HEMP REVOLUTION",
-                "",
-                "CULTIVATING CHANGE",
-                "KEEP IT KETTLE-ISH",
-              ][i]
-            }
-          </b>
+    <section className="values" data-section="values" aria-label="OGILA values">
+      {values.map(({ icon, label }) => (
+        <div key={icon}>
+          <ValueIcon name={icon} />
+          <b>{label}</b>
         </div>
       ))}
     </section>

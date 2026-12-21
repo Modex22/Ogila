@@ -1,6 +1,7 @@
 import React from "react";
 import AppLink from "../common/AppLink.jsx";
 import { sections } from "../../data/storefront.js";
+import { bagProducts } from "../../data/bags.js";
 import { collectionPath } from "../../utils/routes.js";
 import { useStore } from "../../context/StoreContext.jsx";
 export default function MegaMenu() {
@@ -13,6 +14,11 @@ export default function MegaMenu() {
           ? [
               ["OGILA NEWS", "Community Outreach"],
               ["About us"],
+            ]
+          : menu === "BAGS"
+          ? [
+              ["Shop All"],
+              ["Hobo Bags", "Tote Bags", "Pouches"],
             ]
           : [
               menu === "WOMENS"
@@ -50,7 +56,7 @@ export default function MegaMenu() {
         ))}
       </div>
       <img
-        src={sections[menu === "MENS" ? 3 : 1].images[0].src}
+        src={menu === "BAGS" ? bagProducts[0].images[0] : sections[menu === "MENS" ? 3 : 1].images[0].src}
         alt="Latest collection"
       />
     </div>

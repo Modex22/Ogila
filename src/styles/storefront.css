@@ -376,6 +376,7 @@ header {
   align-items: center;
   padding: 40px 40px 20px;
   min-height: 141px;
+  color: var(--color-text);
 }
 .values > div {
   display: flex;
@@ -386,10 +387,14 @@ header {
   font-size: 12px;
   text-align: center;
 }
-.values img {
-  width: 54px;
-  height: 54px;
-  object-fit: contain;
+.values .value-icon {
+  width: 58px;
+  height: 58px;
+  flex-shrink: 0;
+}
+.values b {
+  line-height: 1.35;
+  letter-spacing: .025em;
 }
 footer {
   padding: 40px;

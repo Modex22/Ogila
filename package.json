@@ -7,6 +7,7 @@
     "dev": "vite --host 0.0.0.0",
     "build": "vite build",
     "preview": "vite preview --host 0.0.0.0",
+    "check:bags": "node scripts/check-bags.mjs",
     "check:women": "node scripts/check-womens.mjs",
     "check:footer": "node scripts/check-footer-icons.mjs"
   },

@@ -9,17 +9,19 @@ export default function QuickAddPanel() {
       <img className="quick-preview" src={quick.images[0]} alt={quick.name} />
       <h3>{quick.name}</h3>
       <p>{quick.price}</p>
-      <div className="sizes">
-        {["XS", "S", "M", "L", "XL"].map((z) => (
-          <button
-            key={z}
-            className={z === size ? "selected" : ""}
-            onClick={() => setSize(z)}
-          >
-            {z}
-          </button>
-        ))}
-      </div>
+      {quick.sizes ? <p>Size: {quick.sizes[0]}</p> : (
+        <div className="sizes">
+          {["XS", "S", "M", "L", "XL"].map((z) => (
+            <button
+              key={z}
+              className={z === size ? "selected" : ""}
+              onClick={() => setSize(z)}
+            >
+              {z}
+            </button>
+          ))}
+        </div>
+      )}
       <button className="black" onClick={() => add(quick, size)}>
         ADD TO BAG
       </button>

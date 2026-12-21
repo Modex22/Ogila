@@ -5,7 +5,7 @@ import { newsArticles } from "../../data/news.js";
 export default function NewsSection() {
   return (
     <section className="news" data-section="news">
-      <div className="marquee">{"OGILA NEWS . Community Outreach . ".repeat(8)}</div>
+      <div className="marquee">OGILA NEWS</div>
       <div className="news-track">
         {newsArticles.map((article) => (
           <AppLink

@@ -8,6 +8,7 @@ export default function HomePage() {
   return (
     <main>
       <Hero />
+      <CollectionShowcase gender="bags" />
       <CollectionShowcase gender="womens" index={1} />
       <BestSellers />
       <CollectionShowcase gender="mens" index={3} />

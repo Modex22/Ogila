@@ -22,7 +22,7 @@ export default function StorePanels() {
         className="drawer"
         role="dialog"
         aria-modal="true"
-        aria-label={quick ? "Choose size" : panel}
+        aria-label={quick ? (quick.sizes ? "Quick add" : "Choose size") : panel}
         onClick={(event) => event.stopPropagation()}
       >
         <button className="close" aria-label="Close" autoFocus onClick={close}>

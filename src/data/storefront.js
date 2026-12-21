@@ -1,9 +1,11 @@
 import storefront from "./storefront.json" with { type: "json" };
+import { bagProducts } from "./bags.js";
 import { womenProducts } from "./womens.js";
 import { menProducts } from "./mens.js";
 import { convertAudAmount, convertAudPrice, formatNaira } from "../utils/currency.js";
 
 export const products = [
+  ...bagProducts,
   ...womenProducts,
   ...menProducts,
   ...storefront.products.filter((product) => product.gender !== "mens").map((product) => {

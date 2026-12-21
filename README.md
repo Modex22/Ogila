@@ -21,13 +21,13 @@ Open http://localhost:4173.
 ## Included
 
 - Responsive homepage with a muted, looping campaign video and a pause control, merchandising panels, collections, editorial images and footer.
-- 16 supplied women’s products grouped by category, 24 captured men’s products, and local images/videos in `public/assets`.
+- 8 supplied bags grouped by type, 16 supplied women’s products grouped by category, 24 captured men’s products, and local images/videos in `public/assets`.
 - Collection and product routes, product filtering/sorting, hover images and quick add.
 - Search, size validation, shopping-bag quantities/removal and localStorage persistence.
 - Mobile navigation, keyboard focus indicators, Escape dismissal and dialog focus trapping.
 - Local Contact Us and Delivery & Shipping pages, linked from the help-desk footer. Contact and stockist details use OGILA?s official Instagram bio; shipping costs and timing are handled as enquiries, not unverified promises.
 
-This is a presentation-layer snapshot. Women’s prices use the naira amounts in the supplied filenames. Legacy men’s prices are converted from AUD at an indicative fixed rate of ₦900.053699 per A$1 ([Forbes Advisor](https://www.forbes.com/advisor/money-transfer/currency-converter/aud-ngn/), 21 December 2026) and rounded to the nearest naira; the shipping threshold is rounded to ₦135,000. Region selection is Nigeria (NGN); no live currency conversion is performed. Stock/size availability is not connected to inventory. Checkout, accounts, email signup and reviews require real service integrations. The contact and shipping pages open locally; remaining legacy editorial links open the original website. No tracking scripts or proprietary font files are included.
+This is a presentation-layer snapshot. Bag and women’s prices use the naira amounts in the supplied filenames. Bags are listed as one size. Legacy men’s prices are converted from AUD at an indicative fixed rate of ₦900.053699 per A$1 ([Forbes Advisor](https://www.forbes.com/advisor/money-transfer/currency-converter/aud-ngn/), 21 December 2026) and rounded to the nearest naira; the shipping threshold is rounded to ₦135,000. Region selection is Nigeria (NGN); no live currency conversion is performed. Stock/size availability is not connected to inventory. Checkout, accounts, email signup and reviews require real service integrations. The contact and shipping pages open locally; remaining legacy editorial links open the original website. No tracking scripts or proprietary font files are included.
 
 ## Project structure
 
@@ -45,6 +45,7 @@ src/
   context/                  Shared navigation and shopping state
   hooks/                    Scroll state and dialog focus handling
   data/                     Storefront snapshot and named data exports
+    bags.js                 Supplied bag catalog and categories
     womens.js               Supplied women’s catalog and categories
   styles/                   Base, storefront, pages, panels and responsive CSS
   utils/                    Collection paths and title formatting
@@ -68,6 +69,7 @@ With the production preview running on port 4173:
 ```sh
 node capture/check.mjs
 node scripts/check-structure.mjs
+npm run check:bags
 npm run check:women
 npm run check:footer
 node scripts/check-support.mjs

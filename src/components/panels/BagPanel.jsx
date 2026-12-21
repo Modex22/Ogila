@@ -14,7 +14,7 @@ export default function BagPanel() {
           <p>Your bag is currently empty.</p>
           <button
             className="black"
-            onClick={() => go("/collections/womens-new-arrivals")}
+            onClick={() => go("/collections/bags")}
           >
             CONTINUE SHOPPING
           </button>

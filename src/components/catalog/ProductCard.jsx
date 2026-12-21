@@ -18,7 +18,7 @@ export default function ProductCard({ p }) {
         aria-label={`Quick add ${p.name}`}
         onClick={() => {
           setQuick(p);
-          setSize("");
+          setSize(p.sizes?.[0] || "");
           setNotice("");
         }}
       >

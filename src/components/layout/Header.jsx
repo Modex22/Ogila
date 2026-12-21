@@ -12,17 +12,18 @@ export default function Header() {
     <header
       className={`${home && !scrolled && !menu ? "transparent" : ""}`}
       data-section="header"
+      onMouseLeave={() => setMenu("")}
     >
       <div className="announcement">FREE SHIPPING ON ORDERS OVER ₦135,000</div>
       <div className="nav">
         <div className="desktop-nav">
-          {["WOMENS", "MENS", "CULTURE"].map((n) => (
+          {["BAGS", "WOMENS", "MENS", "CULTURE"].map((n) => (
             <button
               key={n}
               className={n === "CULTURE" ? "ogila-news" : undefined}
               onMouseEnter={() => setMenu(n)}
               onFocus={() => setMenu(n)}
-              onClick={() => setMenu(menu === n ? "" : n)}
+              onClick={() => setMenu(n)}
               aria-expanded={menu === n}
             >
               {n === "CULTURE" ? "OGILA NEWS" : n}

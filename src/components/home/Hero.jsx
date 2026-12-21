@@ -13,7 +13,8 @@ export default function Hero() {
   const wantsPlayback = useRef(autoPlay);
   const media = useRef(null);
   const { video, poster } = sections[0].campaign;
-  const playlist = [video, "/assets/ogila-hero-02.mp4"];
+  // The original second clip includes a black tail after its last picture frame.
+  const playlist = [video, "/assets/ogila-hero-02-trimmed.mp4"];
 
   useEffect(() => {
     const player = media.current;
