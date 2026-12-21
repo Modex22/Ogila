@@ -1,6 +1,7 @@
 import React from "react";
 import { sections } from "../../data/storefront.js";
 import AppLink from "../common/AppLink.jsx";
+import Icon from "../common/Icon.jsx";
 export default function BestSellers() {
   return (
     <section className="best" data-section="best">
@@ -12,7 +13,7 @@ export default function BestSellers() {
           <img src={im.src} alt={`${i ? "Mens" : "Womens"} best sellers`} />
           <div>
             <h2>BEST SELLERS</h2>
-            <span>SHOP {i ? "MENS" : "WOMENS"} ►</span>
+            <span>SHOP {i ? "MENS" : "WOMENS"} <Icon name="play" size={14} /></span>
           </div>
         </AppLink>
       ))}

@@ -42,6 +42,11 @@ img {
   display: block;
   max-width: 100%;
 }
+.icon {
+  display: inline-block;
+  flex-shrink: 0;
+  vertical-align: middle;
+}
 button:focus-visible,
 a:focus-visible,
 input:focus-visible,

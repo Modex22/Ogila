@@ -1,6 +1,7 @@
 import React from "react";
 import { useState } from "react";
 import AppLink from "../components/common/AppLink.jsx";
+import Icon from "../components/common/Icon.jsx";
 import ProductCard from "../components/catalog/ProductCard.jsx";
 import { products } from "../data/storefront.js";
 import { getWomenCategory, womenCategories } from "../data/womens.js";
@@ -44,8 +45,8 @@ export default function CollectionPage() {
       </div>
       <h1>{formatCollectionTitle(slug)}</h1>
       <div className="collection-toolbar">
-        <button onClick={() => setShow(!show)}>
-          FILTER {show ? "−" : "+"}
+        <button onClick={() => setShow(!show)} aria-expanded={show}>
+          FILTER <Icon name={show ? "minus" : "plus"} size={16} />
         </button>
         <span>{list.length} products</span>
         <label>

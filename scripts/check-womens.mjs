@@ -44,7 +44,7 @@ try {
   await page.goto("http://localhost:4173/collections/all-womens-clothing", { waitUntil: "networkidle" });
   assert.deepEqual(await page.locator(".catalog-group h2").allTextContents(), womenCategories);
   assert.equal(await page.locator(".catalog .product-card").count(), 16);
-  await page.getByRole("button", { name: "FILTER +" }).click();
+  await page.getByRole("button", { name: "FILTER", exact: true }).click();
   await page.getByRole("button", { name: "SETS", exact: true }).click();
   assert.equal(await page.locator(".catalog .product-card").count(), 1);
   assert.equal(await page.locator(".catalog .product-card b").textContent(), "₦15,000");

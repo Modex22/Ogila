@@ -207,15 +207,17 @@
     font-size: 24px;
     padding: 14px 0;
     margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
   }
-  .footer-columns summary:after {
-    content: "−";
-    float: right;
-    font-weight: normal;
-    font-size: 18px;
+  .footer-columns details[open] .footer-collapse,
+  .footer-columns details:not([open]) .footer-expand {
+    display: inline-block;
   }
-  .footer-columns details:not([open]) summary:after {
-    content: "+";
+  .footer-columns details[open] .footer-expand,
+  .footer-columns details:not([open]) .footer-collapse {
+    display: none;
   }
   .footer-columns details a {
     border: 0;
@@ -237,6 +239,7 @@
   .payments {
     font-size: 16px;
     line-height: 2;
+    justify-content: center;
   }
   .footer-bottom em {
     font-size: 12px;

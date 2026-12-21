@@ -68,6 +68,9 @@
   padding: 5px 10px;
   border: 1px solid #ccc;
 }
+.bag-item button:not(.remove) {
+  vertical-align: middle;
+}
 .bag-item .remove {
   display: block;
   border: 0;

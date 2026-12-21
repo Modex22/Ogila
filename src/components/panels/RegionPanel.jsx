@@ -1,6 +1,7 @@
 import React from "react";
 
 import { useStore } from "../../context/StoreContext.jsx";
+import Icon from "../common/Icon.jsx";
 export default function RegionPanel() {
   const { region, setRegion, close } = useStore();
   return (
@@ -18,7 +19,7 @@ export default function RegionPanel() {
             close();
           }}
         >
-          {r} {r === region ? "✓" : ""}
+          {r} {r === region && <Icon name="check" size={16} />}
         </button>
       ))}
     </>

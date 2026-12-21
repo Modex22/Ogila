@@ -7,6 +7,8 @@ import HomePage from "./pages/HomePage.jsx";
 import CollectionPage from "./pages/CollectionPage.jsx";
 import ProductPage from "./pages/ProductPage.jsx";
 import CulturePage from "./pages/CulturePage.jsx";
+import ContactPage from "./pages/ContactPage.jsx";
+import ShippingPage from "./pages/ShippingPage.jsx";
 export default function App() {
   const { home, current, url } = useStore();
   return (
@@ -14,6 +16,10 @@ export default function App() {
       <Header />
       {home ? (
         <HomePage />
+      ) : url === "/pages/contact" || url === "/pages/contact/" ? (
+        <ContactPage />
+      ) : url === "/pages/shipping" || url === "/pages/shipping/" ? (
+        <ShippingPage />
       ) : current ? (
         <ProductPage key={current.id} p={current} />
       ) : url.startsWith("/collections") ? (

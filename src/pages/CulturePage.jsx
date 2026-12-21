@@ -1,5 +1,6 @@
 import React from "react";
 import { sections } from "../data/storefront.js";
+import Icon from "../components/common/Icon.jsx";
 export default function CulturePage() {
   return (
     <main className="culture-page">
@@ -13,7 +14,7 @@ export default function CulturePage() {
             rel="noreferrer"
           >
             <img src={im.src} alt={im.alt} />
-            <h2>{im.alt} ↗</h2>
+            <h2>{im.alt} <Icon name="external" size={14} /></h2>
           </a>
         ))}
       </div>

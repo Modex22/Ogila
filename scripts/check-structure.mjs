@@ -54,7 +54,7 @@ try {
       const hero = document.querySelector(".hero-link");
       if (hero) hero.style.backgroundImage = "none";
       const play = document.querySelector(
-        'button[aria-label="Play campaign animation"]',
+        'button[aria-label="Play campaign video"]',
       );
       if (play) play.click();
       document
@@ -103,29 +103,18 @@ try {
     await page.setViewportSize({ width: 1440, height: 900 });
     await page.goto("http://localhost:4173");
     const heroMedia = page.locator(".hero-media");
-    assert.match(await heroMedia.getAttribute("src"), /hero-campaign\.jpg$/);
-    await page.getByRole("button", { name: "Play campaign animation" }).click();
-    assert.match(await heroMedia.getAttribute("src"), /hero-campaign\.gif$/);
-    assert.equal(
-      await heroMedia.evaluate((image) =>
-        image.decode().then(() => image.naturalWidth),
-      ),
-      320,
-    );
-    await page.getByRole("button", { name: "Pause campaign animation" }).click();
-    assert.equal(
-      await heroMedia.getAttribute("src"),
-      "/assets/hero-campaign.gif",
-    );
-    const frame = page.locator(".hero-frame");
-    assert.equal(await frame.isVisible(), true);
-    assert.equal(await frame.evaluate((canvas) => canvas.width), 320);
-    const pausedFrame = await frame.evaluate((canvas) => canvas.toDataURL());
+    assert.match(await heroMedia.getAttribute("src"), /ogila-hero\.mp4$/);
+    await page.waitForFunction(() => document.querySelector(".hero-media").readyState >= 2);
+    assert.equal(await heroMedia.evaluate(video => video.paused), true);
+    assert.equal(await heroMedia.evaluate(video => video.muted && video.volume === 0), true);
+    await page.getByRole("button", { name: "Play campaign video" }).click();
+    await page.waitForFunction(() => document.querySelector(".hero-media").currentTime > 0);
+    await page.getByRole("button", { name: "Pause campaign video" }).click();
+    assert.equal(await heroMedia.evaluate(video => video.paused), true);
+    const pausedTime = await heroMedia.evaluate(video => video.currentTime);
     await page.waitForTimeout(200);
-    assert.equal(
-      await frame.evaluate((canvas) => canvas.toDataURL()),
-      pausedFrame,
-    );
+    assert.equal(await heroMedia.evaluate(video => video.currentTime), pausedTime);
+    assert.equal(await heroMedia.evaluate(video => video.muted), true);
     await page.getByRole("link", { name: "Shop new arrivals" }).click();
     assert.match(page.url(), /\/collections\/womens-new-arrivals$/);
     await page.goto("http://localhost:4173");

@@ -1,0 +1,235 @@
+.support-page {
+  padding: 96px 40px 90px;
+  min-height: 75vh;
+}
+.support-breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  font-size: 11px;
+  margin-bottom: 64px;
+}
+.support-layout {
+  max-width: 1280px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 240px minmax(0, 760px);
+  gap: clamp(40px, 7vw, 120px);
+}
+.support-eyebrow {
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  font-weight: 700;
+  margin: 0 0 18px;
+}
+.support-sidebar {
+  align-self: start;
+  position: sticky;
+  top: 100px;
+}
+.support-sidebar nav {
+  border-top: 1px solid currentColor;
+}
+.support-sidebar nav a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 17px 0;
+  border-bottom: 1px solid currentColor;
+}
+.support-sidebar nav a[aria-current="page"] {
+  font-weight: bold;
+}
+.support-back {
+  display: inline-flex;
+  gap: 12px;
+  align-items: center;
+  margin-top: 32px;
+  font-size: 12px;
+}
+.support-content h1 {
+  font-size: clamp(34px, 4.2vw, 60px);
+  line-height: 1.03;
+  letter-spacing: -0.04em;
+  margin: 0 0 24px;
+}
+.support-intro {
+  font-size: 18px;
+  max-width: 620px;
+  line-height: 1.6;
+  margin-bottom: 40px;
+}
+.support-content h2 {
+  font-size: 26px;
+  letter-spacing: -0.02em;
+  margin: 0 0 16px;
+}
+.support-content p:not(.support-eyebrow):not(.support-intro) {
+  line-height: 1.7;
+  max-width: 600px;
+}
+.support-contact-card {
+  border: 1px solid currentColor;
+  padding: 36px;
+}
+.support-contact-card h2 {
+  font-size: 38px;
+}
+.support-handle {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: fit-content;
+  font-size: 24px;
+  font-weight: 700;
+  margin: 24px 0;
+}
+.support-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  min-height: 48px;
+  padding: 14px 22px;
+  background: var(--color-text);
+  color: var(--color-surface);
+  font-size: 12px;
+  font-weight: bold;
+}
+.support-button:hover {
+  text-decoration: none;
+  opacity: 0.85;
+}
+.support-section {
+  margin-top: 46px;
+}
+.support-inline-link {
+  display: inline-flex;
+  gap: 12px;
+  align-items: center;
+  font-weight: 700;
+  font-size: 13px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.support-stockists {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-top: 24px;
+}
+.support-stockists a {
+  padding: 22px 0;
+  border-top: 1px solid currentColor;
+  border-bottom: 1px solid currentColor;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+.support-delivery-note {
+  border-top: 1px solid currentColor;
+  padding: 30px 0 38px;
+}
+.support-delivery-note .support-button {
+  margin-top: 12px;
+}
+.support-faq details {
+  border-top: 1px solid currentColor;
+  padding: 22px 0;
+}
+.support-faq details:last-child {
+  border-bottom: 1px solid currentColor;
+}
+.support-faq summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+  font-size: 15px;
+  cursor: pointer;
+  list-style: none;
+}
+.support-faq summary::-webkit-details-marker {
+  display: none;
+}
+.support-collapse,
+.support-faq details[open] .support-expand {
+  display: none;
+}
+.support-faq details[open] .support-collapse {
+  display: inline-block;
+}
+.support-faq details p {
+  margin: 16px 30px 0 0;
+}
+.support-help {
+  margin-top: 42px;
+}
+@media (max-width: 900px) {
+  .support-layout {
+    grid-template-columns: 190px minmax(0, 1fr);
+    gap: 36px;
+  }
+}
+@media (max-width: 749px) {
+  .support-page {
+    padding: 75px 16px 60px;
+  }
+  .support-breadcrumb {
+    margin-bottom: 28px;
+    font-size: 10px;
+  }
+  .support-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 36px;
+  }
+  .support-sidebar {
+    position: static;
+    width: 100%;
+  }
+  .support-sidebar > .support-eyebrow,
+  .support-back {
+    display: none;
+  }
+  .support-sidebar nav {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+  .support-sidebar nav a {
+    font-size: 12px;
+  }
+  .support-content h1 {
+    font-size: 36px;
+  }
+  .support-intro {
+    font-size: 16px;
+    margin-bottom: 28px;
+  }
+  .support-contact-card {
+    padding: 24px;
+  }
+  .support-contact-card h2 {
+    font-size: 32px;
+  }
+  .support-handle {
+    font-size: 22px;
+  }
+  .support-button {
+    width: 100%;
+    padding-inline: 15px;
+  }
+  .support-stockists {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .support-stockists a + a {
+    border-top: 0;
+  }
+  .support-section {
+    margin-top: 36px;
+  }
+}

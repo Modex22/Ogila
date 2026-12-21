@@ -1,5 +1,6 @@
 import React from "react";
 import { useState } from "react";
+import Icon from "../common/Icon.jsx";
 export default function Newsletter() {
   const [done, setDone] = useState(false);
   return (
@@ -21,7 +22,7 @@ export default function Newsletter() {
         </label>
       </div>
       <button className="black" type="submit">
-        SIGN UP ►
+        SIGN UP <Icon name="play" size={12} />
       </button>
       {done && (
         <p role="status">

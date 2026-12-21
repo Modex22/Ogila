@@ -1,5 +1,6 @@
 import React from "react";
 import AppLink from "../common/AppLink.jsx";
+import Icon from "../common/Icon.jsx";
 import { products } from "../../data/storefront.js";
 
 import { useStore } from "../../context/StoreContext.jsx";
@@ -45,7 +46,7 @@ export default function BagPanel() {
                         )
                       }
                     >
-                      −
+                      <Icon name="minus" size={16} />
                     </button>{" "}
                     {x.qty}{" "}
                     <button
@@ -58,7 +59,7 @@ export default function BagPanel() {
                         )
                       }
                     >
-                      ＋
+                      <Icon name="plus" size={16} />
                     </button>
                     <button
                       className="remove"

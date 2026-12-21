@@ -1,6 +1,7 @@
 import React from "react";
 import { useState, useRef } from "react";
 import AppLink from "../common/AppLink.jsx";
+import Icon from "../common/Icon.jsx";
 import { products, sections } from "../../data/storefront.js";
 import { womenCategories } from "../../data/womens.js";
 import ProductCard from "../catalog/ProductCard.jsx";
@@ -34,7 +35,7 @@ export default function CollectionShowcase({ gender, index }) {
         <img src={sections[index].images[0].src} alt={`${gender} collection`} />
         <div>
           <h2>ALL {gender === "womens" ? "WOMENS" : "MEN'S"} CLOTHING</h2>
-          <b>SHOP NOW ►</b>
+          <b>SHOP NOW <Icon name="play" size={10} /></b>
         </div>
       </AppLink>
       <div className="merch-content">
@@ -81,7 +82,7 @@ export default function CollectionShowcase({ gender, index }) {
               })
             }
           >
-            →
+            <Icon name="arrow-right" />
           </button>
         )}
       </div>

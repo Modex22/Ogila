@@ -1,6 +1,7 @@
 import React, { useRef, useState } from "react";
 import { sections } from "../../data/storefront.js";
 import AppLink from "../common/AppLink.jsx";
+import Icon from "../common/Icon.jsx";
 
 export default function Hero() {
   const [autoPlay] = useState(() =>
@@ -50,7 +51,7 @@ export default function Hero() {
       </AppLink>
       <div className="hero-copy">
         <h1>OGILA COMMUNITY</h1>
-        <AppLink to="/collections/womens-new-arrivals">SHOP NOW ►</AppLink>
+        <AppLink to="/collections/womens-new-arrivals">SHOP NOW <Icon name="play" size={12} /></AppLink>
       </div>
       <button
         className="pause-video"
@@ -59,7 +60,7 @@ export default function Hero() {
         }
         onClick={togglePlayback}
       >
-        {playing ? "Ⅱ" : "▶"}
+        <Icon name={playing ? "pause" : "play"} size={16} />
       </button>
     </section>
   );

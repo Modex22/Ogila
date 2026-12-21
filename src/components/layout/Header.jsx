@@ -41,7 +41,7 @@ export default function Header() {
         </AppLink>
         <div className="actions">
           <button className="region" onClick={() => setPanel("region")}>
-            {region.split(" · ")[1]}⌄
+            {region.split(" · ")[1]}<Icon name="chevron-down" size={12} />
           </button>
           <button
             className="desktop-search"

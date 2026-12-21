@@ -1,5 +1,6 @@
 import React from "react";
 import AppLink from "../common/AppLink.jsx";
+import Icon from "../common/Icon.jsx";
 import { useStore } from "../../context/StoreContext.jsx";
 export default function ProductCard({ p }) {
   const { setQuick, setSize, setNotice } = useStore();
@@ -21,7 +22,7 @@ export default function ProductCard({ p }) {
           setNotice("");
         }}
       >
-        ＋
+        <Icon name="plus" />
       </button>
       <AppLink to={p.href}>
         <strong>{p.name.split(" - ")[0].toUpperCase()}</strong>
