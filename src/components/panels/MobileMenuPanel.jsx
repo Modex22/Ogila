@@ -4,7 +4,7 @@ import { collectionPath } from "../../utils/routes.js";
 export default function MobileMenuPanel() {
   return (
     <>
-      <h2>EXPLORE</h2>
+      <h2 className="mobile-menu-title">EXPLORE</h2>
       {["bags", "womens", "mens"].map((g) => (
         <details key={g}>
           <summary>{g.toUpperCase()}</summary>

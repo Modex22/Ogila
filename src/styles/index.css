@@ -16,11 +16,32 @@
   font-display: swap;
 }
 
+@font-face {
+  font-family: "Petit Cochon";
+  src: url("/assets/fonts/Petit-Cochon.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
 .desktop-nav button.ogila-news,
 a.ogila-news {
-  font-family: "Chewy", sans-serif;
+  font-family: "Petit Cochon", sans-serif;
   font-size: 38px;
   font-weight: 400;
   letter-spacing: 0.02em;
   line-height: 1.2;
+}
+
+.drawer .mobile-menu-title,
+.footer-columns summary,
+.footer-columns h2,
+.marquee,
+.mobile-title a {
+  font-family: "Petit Cochon", sans-serif;
+  font-weight: 400;
+}
+
+.mobile-title a {
+  font-size: 32px;
 }

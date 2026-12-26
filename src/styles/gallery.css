@@ -1,4 +1,4 @@
-.drawer > a.ogila-news { display: block; width: fit-content; margin-top: 24px; }
+.drawer > a.ogila-news { display: block; width: fit-content; margin-top: 24px; font-size: 28px; }
 .drawer > a.ogila-gallery-link { margin-top: 18px; }
 .community-gallery { padding: 100px 20px 60px; max-width: 1440px; margin: auto; min-height: 70vh; }
 .gallery-heading { padding: 0 10px 20px; }
