@@ -34,12 +34,17 @@ a.ogila-news {
 }
 
 .drawer .mobile-menu-title,
+.drawer summary,
 .footer-columns summary,
 .footer-columns h2,
 .marquee,
 .mobile-title a {
   font-family: "Petit Cochon", sans-serif;
   font-weight: 400;
+}
+
+.drawer summary {
+  font-size: 28px;
 }
 
 .mobile-title a {
