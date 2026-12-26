@@ -1,6 +1,6 @@
 # Afends storefront recreation
 
-Built with React and Vite in the Ogila workspace using the installed `clone-website` skill. Permission to reproduce the reference was confirmed by the user.
+Built with React and Vite in the Ogila workspace. Permission to reproduce the reference was confirmed by the user. The optional `clone-website` agent skill is local-only and is not part of the Git repository; it is not required to run or build the site.
 
 ## Run
 
@@ -25,9 +25,10 @@ Open http://localhost:4173.
 - Collection and product routes, product filtering/sorting, hover images and quick add.
 - Search, size validation, shopping-bag quantities/removal and localStorage persistence.
 - Mobile navigation, keyboard focus indicators, Escape dismissal and dialog focus trapping.
-- Local Contact Us and Delivery & Shipping pages, linked from the help-desk footer. Contact and stockist details use OGILA?s official Instagram bio; shipping costs and timing are handled as enquiries, not unverified promises.
+- Local Contact Us and Delivery & Shipping pages, linked from the help-desk footer. Contact and stockist details use OGILA's official Instagram bio; shipping costs and timing are handled as enquiries, not unverified promises.
+- Local About, community gallery and OGILA News pages.
 
-This is a presentation-layer snapshot. Bag and women’s prices use the naira amounts in the supplied filenames. Bags are listed as one size. Legacy men’s prices are converted from AUD at an indicative fixed rate of ₦900.053699 per A$1 ([Forbes Advisor](https://www.forbes.com/advisor/money-transfer/currency-converter/aud-ngn/), 21 December 2026) and rounded to the nearest naira; the shipping threshold is rounded to ₦135,000. Region selection is Nigeria (NGN); no live currency conversion is performed. Stock/size availability is not connected to inventory. Checkout, accounts, email signup and reviews require real service integrations. The contact and shipping pages open locally; remaining legacy editorial links open the original website. No tracking scripts are included. The OGILA NEWS navigation and marquee, mobile menu headings, footer headings and mobile ALL BAGS link use the supplied Petit Cochon font.
+This is a presentation-layer snapshot. Bag and women’s prices use the naira amounts in the supplied filenames. Bags are listed as one size. Legacy men’s prices are converted from AUD at an indicative fixed rate of ₦900.053699 per A$1 ([Forbes Advisor](https://www.forbes.com/advisor/money-transfer/currency-converter/aud-ngn/), 21 December 2026) and rounded to the nearest naira; the shipping threshold is rounded to ₦135,000. Region selection is Nigeria (NGN); no live currency conversion is performed. Stock/size availability is not connected to inventory. Checkout, accounts, email signup and reviews require real service integrations. The contact and shipping pages open locally; remaining legacy editorial links open the original website. No tracking scripts are included. The supplied Petit Cochon font is used for the OGILA NEWS navigation and marquee, mobile menu headings, footer headings, mobile ALL BAGS link, and the Gallery, News and About page headings.
 
 ## Project structure
 
@@ -35,7 +36,7 @@ This is a presentation-layer snapshot. Bag and women’s prices use the naira am
 src/
   main.jsx                  React entry point
   App.jsx                   Shared layout and page selection
-  pages/                    Home, collection, product, culture and support pages
+  pages/                    Home, collection, product, culture, gallery, about and support pages
   components/
     common/                 Internal navigation link and icons
     layout/                 Header, mega menu, footer and newsletter
@@ -47,7 +48,7 @@ src/
   data/                     Storefront snapshot and named data exports
     bags.js                 Supplied bag catalog and categories
     womens.js               Supplied women’s catalog and categories
-  styles/                   Base, storefront, pages, panels and responsive CSS
+  styles/                   Base, storefront, pages, panels, gallery, about and responsive CSS
   utils/                    Collection paths and title formatting
 public/assets/              Local images and videos
 scripts/check-structure.mjs  Refactor visual and interaction checks

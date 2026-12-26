@@ -2,3 +2,4 @@ node_modules/
 dist/
 *.log
 reference.html
+.agents/skills/clone-website/

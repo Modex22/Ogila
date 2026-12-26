@@ -42,6 +42,8 @@
   margin-bottom: 18px;
 }
 .news-index > h1 {
+  font-family: "Petit Cochon", sans-serif;
+  font-weight: 400;
   margin-bottom: 36px;
 }
 .breadcrumbs {

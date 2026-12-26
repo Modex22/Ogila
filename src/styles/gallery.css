@@ -4,7 +4,7 @@
 .gallery-heading { padding: 0 10px 20px; }
 .gallery-back { display: inline-block; margin-bottom: 36px; font-size: 14px; }
 .gallery-eyebrow { font-size: 10px; letter-spacing: .18em; margin: 0 0 10px; }
-.gallery-heading h1 { font-family: "Chewy", sans-serif; font-weight: 400; font-size: clamp(38px, 6vw, 72px); line-height: 1.1; margin: 0 0 16px; }
+.gallery-heading h1 { font-family: "Petit Cochon", sans-serif; font-weight: 400; font-size: clamp(38px, 6vw, 72px); line-height: 1.1; margin: 0 0 16px; }
 .gallery-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
 .gallery-toolbar p { margin: 0; font-size: 13px; }
 .gallery-filters { display: flex; gap: 2px; padding: 4px; border-radius: 30px; background: #2a531b12; }
